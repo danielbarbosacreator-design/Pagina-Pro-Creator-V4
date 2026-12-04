@@ -496,3 +496,17 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 @media (min-width:768px) and (max-width:1024px){.hero-stack .hero-visual,.hero-stack .hero-video{max-width:520px}}
 @media (max-width:767px){.hero-stack .hero-video{aspect-ratio:1280/1372;max-width:100%}}
 .hero-video.is-ended .vsl-cta,.hero-video.is-ended .vsl-play{display:none}
+/* Depoimentos reais (avaliações do app) */
+.t-grid-real{grid-template-columns:1.1fr 1fr;align-items:stretch;max-width:1040px;margin:0 auto}
+.t-grid-real .t-card{width:auto}
+.t-stars{color:#F5B000;font-size:20px;letter-spacing:2px;line-height:1}
+.t-feature blockquote{font-size:20px;line-height:1.5;color:#0B1B33}
+.t-avatar{width:48px;height:48px;border-radius:50%;object-fit:cover;border:1px solid #E3E9F2;flex:none}
+.t-ratings ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.t-rate{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #E3E9F2}
+.t-rate:first-child{border-top:0;padding-top:4px}
+.t-rate img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:1px solid #E3E9F2;flex:none}
+.t-rate-name{flex:1;min-width:0;font-weight:600;color:#0B1B33;font-size:15px}
+.t-rate .t-stars{font-size:15px;letter-spacing:1px}
+@media (max-width:900px){.t-grid-real{grid-template-columns:1fr}}
+@media (max-width:767px){.t-feature blockquote{font-size:17px}.t-proof .proof-avatars img{width:32px;height:32px;margin-left:-8px}}
