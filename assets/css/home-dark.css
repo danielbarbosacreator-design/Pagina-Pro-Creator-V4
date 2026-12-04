@@ -505,4 +505,4 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .t-rate-name{flex:1;min-width:0;font-weight:600;color:#0B1B33;font-size:15px}
 .t-rate .t-stars{font-size:15px;letter-spacing:1px}
 @media (max-width:900px){.t-grid-real{grid-template-columns:1fr}}
-@media (max-width:767px){.t-feature blockquote{font-size:17px}.t-proof .proof-avatars img{width:34px;height:34px;margin-left:-8px}}
+@media (max-width:767px){.t-feature blockquote{font-size:17px}.t-proof .proof-avatars img{width:32px;height:32px;margin-left:-8px}}
