@@ -44,6 +44,11 @@
         window.fbq('trackCustom', 'LandingCheckoutClick', { content_name: a.dataset.plan, cta_position: a.dataset.pcCta || '', value: Number(a.dataset.value), currency: 'BRL' });
       });
     });
+    document.querySelectorAll('[data-wa-plan]').forEach(function (a) {
+      a.addEventListener('click', function () {
+        window.fbq('trackCustom', 'ExpansaoWhatsAppClick', { content_name: a.dataset.waPlan });
+      });
+    });
   }
 
   loadGA();
