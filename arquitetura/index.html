@@ -257,8 +257,8 @@ v.addEventListener('pause',function(){pl.hidden=false;});
 function go(){if(!snd){snd=true;v.loop=false;v.muted=false;v.currentTime=0;pl.hidden=true;v.play().catch(function(){});}else if(v.paused){v.play().catch(function(){});}else{v.pause();}}
 w.addEventListener('click',go);w.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});})();
 </script>
-<script src="/assets/js/main.js" defer></script>
-<script src="/assets/js/cookies.js" defer></script>
+<script src="/assets/js/main.js?v=20261217a" defer></script>
+<script src="/assets/js/cookies.js?v=20261217a" defer></script>
 
 <script>
 (function(){var f=document.querySelector('.bottom-fade');if(!f)return;function u(){var end=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-40;f.classList.toggle('on',window.scrollY>40&&!end);}window.addEventListener('scroll',u,{passive:true});u();})();

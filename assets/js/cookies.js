@@ -54,3 +54,84 @@
   loadGA();
   if (!isPreview) loadMeta();
 })();
+
+/* Origem da visita → link do checkout da Greenn (central de tracking, 17/12/2026).
+   A Greenn devolve no aviso de venda os parâmetros que chegam no link do checkout (saleMetas). Antes, as UTMs
+   só iam para o checkout se estivessem na URL da própria página: ao trocar de página no site ou voltar outro
+   dia, a venda chegava sem origem. Agora:
+   - a última visita com UTM fica guardada neste navegador por 7 dias (localStorage) e é reaproveitada;
+   - UTM nova sempre substitui a guardada (vale o último anúncio clicado);
+   - UTM reaproveitada de outra visita vai marcada (pc_at=r e pc_age = horas desde o clique), para o painel saber;
+   - sem UTM nenhuma, nada é inventado: o link leva só de onde a visita veio (pc_ref: direct, google,
+     instagram, facebook, whatsapp ou o site de origem).
+   Não cria identificador de pessoa nem guarda dado pessoal: só parâmetros de campanha que já vieram no link.
+   Não altera oferta nem ch_id e não sobrescreve parâmetro que o link já tenha. */
+(function () {
+  var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  var KEY = 'pc_origem_v1', REF_KEY = 'pc_ref_v1';
+  var TTL = 7 * 24 * 3600 * 1000, SAME_VISIT = 30 * 60 * 1000;
+  var now = Date.now(), q;
+  try { q = new URLSearchParams(location.search); } catch (e) { return; }
+  function clean(v) { return String(v == null ? '' : v).replace(/\s+/g, ' ').trim().slice(0, 200); }
+  function get(store, key) { try { return window[store].getItem(key); } catch (e) { return null; } }
+  function set(store, key, v) { try { window[store].setItem(key, v); } catch (e) {} }
+
+  /* 1. De onde veio esta visita: só o nome do site de origem, guardado enquanto a aba estiver aberta. */
+  function refName() {
+    var host = '';
+    try { host = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) {}
+    if (!host) return 'direct';
+    if (host === location.hostname.toLowerCase()) return '';
+    host = host.replace(/^www\./, '');
+    if (/instagram/.test(host)) return 'instagram';
+    if (/facebook|messenger|(^|\.)fb\.(com|me)$/.test(host)) return 'facebook';
+    if (/whatsapp|(^|\.)wa\.me$/.test(host)) return 'whatsapp';
+    if (/android\.gm$/.test(host)) return 'gmail';
+    if (/(^|\.)google\./.test(host) || /googlequicksearchbox/.test(host)) return 'google';
+    return host.replace(/[^a-z0-9.\-]/g, '').slice(0, 40);
+  }
+  var ref = get('sessionStorage', REF_KEY);
+  if (ref == null) { ref = refName(); if (ref) set('sessionStorage', REF_KEY, ref); }
+
+  /* 2. Última visita com UTM (7 dias). */
+  var rec = null;
+  try { rec = JSON.parse(get('localStorage', KEY) || 'null'); } catch (e) {}
+  if (rec && (typeof rec !== 'object' || typeof rec.t !== 'number' || !rec.p || typeof rec.p !== 'object' || now - rec.t > TTL || rec.t - now > 60000)) {
+    rec = null;
+    try { window.localStorage.removeItem(KEY); } catch (e) {}
+  }
+  var fresh = {}, hasFresh = false;
+  UTM.forEach(function (k) { var v = clean(q.get(k)); if (v) { fresh[k] = v; hasFresh = true; } });
+  var fbclid = clean(q.get('fbclid'));
+  if (hasFresh) {
+    rec = { t: now, lp: location.pathname.slice(0, 80), p: fresh, c: fbclid };
+    set('localStorage', KEY, JSON.stringify(rec));
+  } else if (fbclid) {
+    /* Clique do Instagram/Facebook sem UTM: guarda só o clique; UTM guardada de outro anúncio continua valendo. */
+    if (rec) rec.c = fbclid; else rec = { t: now, lp: location.pathname.slice(0, 80), p: {}, c: fbclid };
+    set('localStorage', KEY, JSON.stringify(rec));
+  }
+  var reused = !!rec && now - rec.t > SAME_VISIT;
+
+  /* 3. Links do checkout. */
+  var links = document.querySelectorAll('a[href*="greenn.com.br"]');
+  for (var i = 0; i < links.length; i++) {
+    try {
+      var a = links[i], u = new URL(a.href), added = false;
+      if (rec) {
+        UTM.forEach(function (k) {
+          var v = clean(rec.p[k]);
+          if (v && !u.searchParams.has(k)) { u.searchParams.set(k, v); added = true; }
+        });
+        if (rec.c && !u.searchParams.has('fbclid')) u.searchParams.set('fbclid', clean(rec.c));
+      }
+      if (added) {
+        u.searchParams.set('pc_at', reused ? 'r' : 'd');
+        if (reused) u.searchParams.set('pc_age', String(Math.max(0, Math.floor((now - rec.t) / 3600000))));
+        if (rec.lp) u.searchParams.set('pc_lp', clean(rec.lp).slice(0, 80));
+      }
+      if (ref && !u.searchParams.has('pc_ref')) u.searchParams.set('pc_ref', ref);
+      a.href = u.toString();
+    } catch (e) {}
+  }
+})();
