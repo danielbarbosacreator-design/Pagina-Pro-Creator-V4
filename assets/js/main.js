@@ -220,17 +220,4 @@
   ['#planos', '#comecar', '.footer'].forEach(function (sel) { var el = document.querySelector(sel); if (el) bo.observe(el); });
 })();
 
-/* Leva as UTMs do anúncio para o link da Greenn (a Greenn devolve utm_* no webhook em saleMetas).
-   Só acrescenta parâmetros que ainda não existem no link; não altera oferta nem ch_id. */
-(function () {
-  var q = new URLSearchParams(location.search);
-  var keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
-  if (!keys.some(function (k) { return q.get(k); })) return;
-  document.querySelectorAll('a[href*="greenn.com.br"]').forEach(function (a) {
-    try {
-      var u = new URL(a.href);
-      keys.forEach(function (k) { var v = q.get(k); if (v && !u.searchParams.has(k)) u.searchParams.set(k, v); });
-      a.href = u.toString();
-    } catch (e) {}
-  });
-})();
+/* As UTMs do anúncio vão para o link da Greenn pelo cookies.js (bloco "Origem da visita"), que roda em todas as páginas. */
