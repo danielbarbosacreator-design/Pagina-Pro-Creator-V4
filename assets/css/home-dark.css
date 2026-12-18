@@ -346,6 +346,8 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .expand-intro,.expand-foot{color:var(--pc-fg2);font-size:.92rem;margin:0 0 14px}
 .expand-foot{margin:14px 0 0;font-size:.82rem}
 .expand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.expand-grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1100px){.expand-grid-4{grid-template-columns:repeat(2,1fr)}}
 .xp{border:1px solid var(--pc-line);border-radius:10px;padding:16px;background:var(--pc-card);display:flex;flex-direction:column}
 .xp h4{margin:0 0 4px;font-size:1.05rem;color:var(--pc-fg,#fff)}
 .xp-price{margin:0 0 10px;font-weight:700;font-size:1.2rem;color:var(--pc-fg,#fff)}

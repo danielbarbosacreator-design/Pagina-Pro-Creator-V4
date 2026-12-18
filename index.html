@@ -40,8 +40,8 @@
 @font-face{font-family:'Albert Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/albert-sans-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:'Albert Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/albert-sans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 </style>
-<link rel="stylesheet" href="assets/css/style.css?v=20261108vit1">
-<link rel="stylesheet" href="assets/css/home-dark.css?v=20261204b">
+<link rel="stylesheet" href="assets/css/style.css?v=20261218b">
+<link rel="stylesheet" href="assets/css/home-dark.css?v=20261218b">
 <style>
 #pc-loader{position:fixed;inset:0;z-index:10000;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .35s ease,visibility .35s}
 #pc-loader.done{opacity:0;visibility:hidden}
@@ -445,7 +445,7 @@ fbq('init','912571467763616');fbq('track','PageView');
           <div data-fit-body></div>
           <div class="fit-cta">
             <a class="btn btn-primary" data-fit-cta data-plan="vitalicio" data-value="67.90" data-pc-cta="fit_resposta" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer">Garantir minha Licença Vitalícia por R$ 67,90 <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
-            <p class="fit-limits">Pagamento único. Na Licença Vitalícia: até 50 clientes, 20 propostas, 10 contratos e 10 ordens de serviço por mês, recibos ilimitados. <a href="#plano-vitalicio">Ver tudo o que está incluso</a></p>
+            <p class="fit-limits">Pagamento único. A licença inclui 1.000 clientes e, todo mês, 100 propostas, 20 contratos e 100 ordens de serviço, com recibos ilimitados. <a href="#plano-vitalicio">Ver tudo o que está incluso</a></p>
           </div>
         </div>
       </div>
@@ -467,7 +467,7 @@ if(!('IntersectionObserver' in window)){load();return;}new IntersectionObserver(
               <article class="plan plan-lifetime" id="plano-vitalicio" data-reveal>
           <div class="plan-lifetime-main">
             <div><div class="plan-label">Pagamento único</div><div class="plan-name"><h3>Licença Vitalícia</h3><span class="plan-tag">Sem mensalidade obrigatória</span></div></div>
-            <p class="plan-desc">O sistema comercial da sua empresa, com a sua marca. Recursos e limites definidos, sem mensalidade obrigatória.</p>
+            <p class="plan-desc">O sistema comercial da sua empresa, com a sua marca. Pague uma vez e use todo mês, sem mensalidade obrigatória.</p>
             <div class="price-wrap"><div class="price" aria-label="R$ 67,90 em pagamento único"><span class="cur">R$</span><span class="int">67</span><span class="dec">,90 único</span></div></div>
             <a class="btn btn-primary btn-block" data-plan="vitalicio" data-value="67.90" data-pc-cta="planos_card" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer">Garantir minha Licença Vitalícia <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
             <p class="plan-assure">Acesso imediato · Garantia de 7 dias · Sem renovação automática</p>
@@ -485,30 +485,18 @@ if(!('IntersectionObserver' in window)){load();return;}new IntersectionObserver(
             <li><svg class="icon"><use href="#i-check"/></svg>Financeiro básico</li>
             </ul>
             <div class="plan-limits">
-              <span class="plan-limits-title">Limites da Licença Vitalícia</span>
-              <p class="plan-limits-renew">Os limites mensais renovam sozinhos todo mês, sem pagar nada a mais.</p>
-              <div class="limit-grid">
-                <div><b>50</b><span>clientes cadastrados</span></div>
-                <div><b>20</b><span>propostas a cada mês</span></div>
-                <div><b>10</b><span>contratos a cada mês</span></div>
-                <div><b>10</b><span>ordens de serviço a cada mês</span></div>
+              <span class="plan-limits-title">O que sua licença inclui</span>
+              <p class="plan-limits-renew">Tudo renova sozinho todo mês, sem pagar nada a mais.</p>
+              <div class="limit-grid limit-grid-5">
+                <div><b>1.000</b><span>clientes para cadastrar</span></div>
+                <div><b>100</b><span>propostas para criar todo mês</span></div>
+                <div><b>20</b><span>contratos para gerar todo mês</span></div>
+                <div><b>100</b><span>ordens de serviço todo mês</span></div>
+                <div><b class="lim-word">Ilimitados</b><span>recibos para emitir</span></div>
               </div>
-              <p>Recibos ilimitados. Precisa de mais capacidade no futuro? Upgrades mensais são opcionais e ficam dentro do aplicativo.</p>
             </div>
           </div>
         </article>
-      <details class="expand" id="planos-expansao" data-reveal>
-        <summary><span class="expand-q">Sua empresa precisa de mais capacidade?</span><span class="expand-btn">Conhecer planos de expansão <svg class="icon"><use href="#i-plus"/></svg></span></summary>
-        <div class="expand-body">
-          <p class="expand-intro">A Licença Vitalícia não exige mensalidade. Se a sua operação crescer, há planos mensais opcionais com mais capacidade, contratados dentro do aplicativo.</p>
-          <div class="expand-grid">
-            <div class="xp"><h4>Pro</h4><p class="xp-price">R$ 97,90<small>/mês</small></p><ul><li>Até 500 clientes</li><li>150 propostas e 40 contratos/mês</li><li>60 ordens de serviço/mês</li><li>Até 3 usuários</li><li>Integração Asaas</li><li>Upload de contratos próprios em PDF</li><li>Suporte prioritário</li></ul></div>
-            <div class="xp"><h4>Business</h4><p class="xp-price">R$ 159,90<small>/mês</small></p><ul><li>Tudo do Pro</li><li>Clientes, propostas, contratos e OS ilimitados*</li><li>Até 10 usuários</li><li>Integração Asaas</li><li>Suporte VIP</li></ul></div>
-            <div class="xp"><h4>Enterprise</h4><p class="xp-price">R$ 297,90<small>/mês</small></p><ul><li>Tudo do Business</li><li>Até 20 usuários</li><li>Contratos ilimitados*</li><li>Configurações sob medida</li><li>Atendimento diferenciado</li></ul></div>
-          </div>
-          <p class="expand-foot">*Conforme as regras do plano. Planos anuais e contratação disponíveis dentro do aplicativo.</p>
-        </div>
-      </details>
       <p class="plans-note" data-reveal><strong>Garantia de 7 dias:</strong> se nos primeiros 7 dias você entender que o Pro Creator não é para a sua empresa, solicite o reembolso dentro desse prazo, conforme as condições da compra.</p>
     </div>
   </section>
@@ -523,14 +511,14 @@ if(!('IntersectionObserver' in window)){load();return;}new IntersectionObserver(
         </div>
         <div class="faq-list">
           <details class="faq-item" open><summary>Vou pagar mensalidade?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Não. A Licença Vitalícia é paga uma única vez, R$ 67,90. Não há mensalidade obrigatória para manter os recursos incluídos na licença, e a compra não tem renovação automática.</p></details>
-          <details class="faq-item"><summary>Posso usar todos os dias?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Sim. Você usa o Pro Creator na rotina da empresa, sem limite de acessos. Os limites da licença valem para a quantidade de clientes cadastrados e de propostas, contratos e ordens de serviço criados por mês.</p></details>
-          <details class="faq-item"><summary>Quais são os recursos e limites incluídos?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Logo da empresa no perfil e nos documentos, propostas com a sua marca, envio por link, WhatsApp ou PDF, acompanhamento de visualizações, aprovação online, contratos com assinatura digital, ordens de serviço, recibos ilimitados e financeiro básico. Limites: 50 clientes cadastrados, 20 propostas, 10 contratos e 10 ordens de serviço por mês.</p></details>
+          <details class="faq-item"><summary>Posso usar todos os dias?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Sim. Você usa o Pro Creator na rotina da empresa, sem limite de acessos. A licença inclui 1.000 clientes cadastrados e, todo mês, 100 propostas, 20 contratos e 100 ordens de serviço, que renovam sozinhos.</p></details>
+          <details class="faq-item"><summary>O que a Licença Vitalícia inclui?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Logo da empresa no perfil e nos documentos, propostas com a sua marca, envio por link, WhatsApp ou PDF, acompanhamento de visualizações, aprovação online, contratos com assinatura digital, ordens de serviço, recibos ilimitados e financeiro básico. Capacidade: 1.000 clientes cadastrados e, todo mês, 100 propostas, 20 contratos e 100 ordens de serviço.</p></details>
           <details class="faq-item"><summary>Como funciona a personalização com a minha marca?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Você cadastra a logo da sua empresa no perfil. Ela identifica o seu perfil dentro do sistema e aparece nas propostas, contratos, ordens de serviço e recibos que você gera.</p></details>
           <details class="faq-item"><summary>Licença vitalícia significa que eu compro o software?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Não. A Licença Vitalícia é uma licença de uso: você paga uma vez e utiliza a plataforma, com os recursos e limites da licença, sem mensalidade obrigatória. O software, o código e a marca Pro Creator continuam sendo do Pro Creator, conforme os <a href="https://termos-de-usoo.netlify.app/" target="_blank" rel="noopener noreferrer">Termos de Uso</a>.</p></details>
           <details class="faq-item"><summary>Os contratos têm assinatura digital?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Sim. O Pro Creator é integrado à Autentique para enviar o contrato para assinatura digital e acompanhar o processo.</p></details>
           <details class="faq-item"><summary>Vou saber quando o cliente abrir a proposta?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Sim. Ao compartilhar a proposta por link, você acompanha as visualizações no sistema, e o cliente pode aprovar a proposta pelo próprio link.</p></details>
           <details class="faq-item"><summary>Funciona no celular e no computador?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Sim. O Pro Creator funciona pelo navegador, no computador e no celular, sem instalar nada.</p></details>
-          <details class="faq-item"><summary>E se um dia eu precisar de mais?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Dentro do aplicativo existem planos opcionais com mais capacidade: Pro (R$ 97,90/mês, até 3 usuários), Business (R$ 159,90/mês, até 10 usuários) e Enterprise (R$ 297,90/mês, até 20 usuários), também com opção anual. O upgrade não é obrigatório: a sua Licença Vitalícia continua valendo com os recursos e limites contratados. <a href="#planos-expansao">Ver planos de expansão</a>.</p></details>
+          <details class="faq-item"><summary>E se um dia eu precisar de mais?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Dentro do aplicativo existem planos mensais opcionais, a partir de R$ 27,90/mês, com mais pessoas na equipe, cobrança por Pix e boleto pelo link da proposta e automações. O upgrade não é obrigatório: a sua Licença Vitalícia continua valendo com tudo o que ela inclui. <a href="/planos/">Ver os planos</a>.</p></details>
           <details class="faq-item"><summary>Quantas pessoas podem usar a Licença Vitalícia?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>A Licença Vitalícia é para 1 usuário. Para colocar sua equipe, cada um com seu login, os planos mensais liberam mais usuários na mesma conta.</p></details>
           <details class="faq-item"><summary>Posso colocar fotos nos orçamentos?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Sim. Na Licença Vitalícia você coloca fotos nos produtos e serviços. Capas personalizadas estão disponíveis a partir do plano Pro.</p></details>
           <details class="faq-item"><summary>O sistema gera boleto e nota fiscal?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Nos planos mensais com integração Asaas, você gera cobranças por boleto, Pix ou cartão direto do sistema. A nota fiscal é emitida pelo próprio Asaas, que pode enviá-la automaticamente quando o cliente paga.</p></details>
