@@ -881,3 +881,29 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .final .h2{font-size:1.32rem}
   .final .microcopy{font-size:11.5px}
 }
+/* 29/12 16h: "Como funciona" em cartões, no mesmo padrão dos cartões de Recursos (Daniel: "em bloquinho") */
+.how .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:40px 0 0;border-bottom:0}
+.how .step{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"num chip" "title title" "text text" "tag tag";grid-template-rows:auto auto 1fr auto;align-items:center;gap:12px;padding:24px;border:1px solid var(--pc-line);border-radius:var(--radius);background:var(--pc-card);transition:border-color .3s ease,box-shadow .3s ease}
+.how .step:hover{border-color:#36507A;box-shadow:var(--shadow)}
+.how .step>div{display:contents}
+.how .step-num{grid-area:num;width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:rgba(22,136,255,.14);border:1px solid rgba(22,136,255,.28);color:#fff;font-size:1rem;font-weight:600;letter-spacing:0}
+.how .step-num span{margin-right:1px}
+.how .step .chip{grid-area:chip;justify-self:end;margin:0;height:28px;padding:0 12px;font-size:12px}
+.how .step h3{grid-area:title;font-size:1.2rem;line-height:1.25;margin:4px 0 0}
+.how .step p{grid-area:text;align-self:start;margin:0;font-size:15px;line-height:1.5}
+.how .step-tag{grid-area:tag;display:block;text-align:left;font-size:12.5px;padding-top:12px;border-top:1px solid var(--pc-line)}
+.how .step:nth-child(2){background:linear-gradient(150deg,rgba(22,136,255,.32),rgba(20,36,62,1) 65%);border-color:rgba(72,146,255,.45)}
+.how .step:nth-child(2) .step-num{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2)}
+.how .step:nth-child(2) p{color:#D5E2F5}
+@media (max-width:1024px){.how .steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:767px){
+  .how{padding:40px 0}
+  .how .steps{grid-template-columns:1fr;gap:8px;margin-top:18px}
+  .how .step{grid-template-columns:34px minmax(0,1fr);grid-template-areas:"num title" "text text";grid-template-rows:auto auto;column-gap:12px;row-gap:6px;padding:14px}
+  .how .step-num{width:34px;height:34px;border-radius:9px;font-size:.85rem}
+  .how .step-num span{display:none}
+  .how .step .chip,.how .step-tag{display:none}
+  .how .step h3{font-size:1rem;line-height:1.25;margin:0}
+  .how .step p{font-size:13.5px;line-height:1.45}
+  .how-cta{padding-top:18px}
+}
