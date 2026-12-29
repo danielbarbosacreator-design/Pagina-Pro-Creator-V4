@@ -907,3 +907,11 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .how .step p{font-size:13.5px;line-height:1.45}
   .how-cta{padding-top:18px}
 }
+/* 29/12 16h10: topo só com a marca (sem menu). Celular: topo rola junto com a página. Computador: marca + botão, fixo (lá não existe botão flutuante). Botão flutuante do celular mais fino. */
+.header .nav,.menu-toggle,.mobile-nav{display:none!important}
+@media (max-width:1024px){.header{position:absolute}}
+@media (max-width:1024px){
+  .sticky-cta{padding:8px 14px calc(8px + env(safe-area-inset-bottom))}
+  .sticky-cta .btn{min-height:44px;font-size:14.5px}
+  body.has-sticky-cta{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+}
