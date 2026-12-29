@@ -575,3 +575,11 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .hv2-video-sec .hero-video{aspect-ratio:1280/1372;max-width:100%}
 @media (max-width:767px){.hv2-video-sec .hero-video .vsl-unmute{top:auto;bottom:16px;right:auto;left:50%;transform:translateX(-50%)}}
 .hv2-video-sec .hero-video video{object-fit:contain;background:#fff}
+/* 3 aparelhos no topo (computador atrás, tablet à esquerda, celular à direita) */
+.hero-v2 .hv2-devices{position:relative;width:100%;max-width:620px;justify-self:end;padding:0 4% 12% 8%}
+.hero-v2 .hv2-dev{display:block;height:auto;filter:drop-shadow(0 26px 40px rgba(0,0,0,.55))}
+.hero-v2 .hv2-dev-pc{width:100%}
+.hero-v2 .hv2-dev-tab{position:absolute;left:0;bottom:0;width:44%}
+.hero-v2 .hv2-dev-cel{position:absolute;right:0;bottom:-2%;width:22%}
+@media (max-width:1024px){.hero-v2 .hv2-devices{justify-self:center}}
+@media (max-width:767px){.hero-v2 .hv2-devices{display:none}}
