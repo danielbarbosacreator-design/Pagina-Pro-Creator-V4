@@ -41,7 +41,7 @@
 @font-face{font-family:'Albert Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/albert-sans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 </style>
 <link rel="stylesheet" href="assets/css/style.css?v=20261218b">
-<link rel="stylesheet" href="assets/css/home-dark.css?v=20261229d">
+<link rel="stylesheet" href="assets/css/home-dark.css?v=20261229f">
 <style>
 #pc-loader{position:fixed;inset:0;z-index:10000;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .35s ease,visibility .35s}
 #pc-loader.done{opacity:0;visibility:hidden}
@@ -150,25 +150,8 @@ fbq('init','912571467763616');fbq('track','PageView');
           <li><svg class="icon"><use href="#i-check"/></svg>Atendimento no chat do app</li>
         </ul>
       </div>
-      <!-- Celular do topo: proposta que o cliente recebe (troque pelo mockup final do celular quando estiver pronto) -->
-      <div class="hv2-phone" aria-hidden="true">
-        <div class="hv2-frame">
-          <div class="hv2-cover">
-            <span class="hv2-logo">SUA<br>LOGO</span>
-            <span class="hv2-num">Proposta nº 012</span>
-            <b class="hv2-ptitle">Instalação de câmeras</b>
-            <span class="hv2-for">Preparada para <b>Mercado Bom Preço</b></span>
-          </div>
-          <div class="hv2-body">
-            <div class="hv2-item"><span>4 câmeras Full HD</span><b>R$ 2.600,00</b></div>
-            <div class="hv2-item"><span>Gravador + HD 1 TB</span><b>R$ 1.450,00</b></div>
-            <div class="hv2-item"><span>Instalação e configuração</span><b>R$ 800,00</b></div>
-            <div class="hv2-total"><span>Total</span><b>R$ 4.850,00</b></div>
-            <span class="hv2-accept">Aprovar proposta</span>
-          </div>
-        </div>
-        <div class="hv2-toast hv2-t1"><svg class="icon"><use href="#i-eye"/></svg><span><b>Cliente abriu sua proposta</b>agora</span></div>
-        <div class="hv2-toast hv2-t2"><svg class="icon"><use href="#i-check"/></svg><span><b>Proposta aprovada</b>R$ 4.850,00</span></div>
+      <div class="hv2-devices">
+        <img class="hv2-dev-all" src="assets/img/hero-aparelhos-1000.webp?v=2" srcset="assets/img/hero-aparelhos-700.webp?v=2 700w, assets/img/hero-aparelhos-1000.webp?v=2 1000w, assets/img/hero-aparelhos-1600.webp?v=2 1600w" sizes="(max-width: 767px) 92vw, (max-width: 1024px) 640px, 46vw" alt="Painel do Pro Creator no computador, no tablet e no celular" width="1600" height="1178" fetchpriority="high" decoding="async">
       </div>
     </div>
   </section>
@@ -428,7 +411,6 @@ fbq('init','912571467763616');fbq('track','PageView');
         <p class="lead">Monte a proposta na visita, pelo celular. No escritório, abra no computador ou no tablet, com a mesma conta. Sem instalar nada.</p>
         <ul class="np-chips"><li>Celular</li><li>Tablet</li><li>Computador</li></ul>
       </div>
-      <img class="np-devices-img" data-reveal src="assets/img/hero-aparelhos-1000.webp?v=1" srcset="assets/img/hero-aparelhos-700.webp?v=1 700w, assets/img/hero-aparelhos-1000.webp?v=1 1000w, assets/img/hero-aparelhos-1600.webp?v=1 1600w" sizes="(max-width: 767px) 94vw, 900px" alt="Pro Creator no computador, no tablet e no celular" width="1600" height="1178" loading="lazy" decoding="async">
     </div>
   </section>
 
@@ -472,10 +454,30 @@ fbq('init','912571467763616');fbq('track','PageView');
         <span class="np-g-seal"><b>7</b>dias</span>
         <p><strong>Garantia de 7 dias para testar de verdade.</strong> Se não for para a sua empresa, você pede o reembolso dentro do prazo, conforme as condições da compra.</p>
       </div>
-      <!-- Bloco do Daniel: trocar o círculo pela foto e o texto entre colchetes pelas 2 linhas dele -->
-      <div class="np-founder" data-reveal>
-        <span class="np-founder-photo" aria-hidden="true">Sua foto</span>
-        <p>“Oi, eu sou o Daniel, criador do Pro Creator. [Aqui entram 2 linhas suas: por que você criou o Pro Creator.] Ficou com dúvida? Você fala com a gente pelo chat dentro do app.”</p>
+    </div>
+  </section>
+
+  <!-- FEITO POR QUEM VIVE DISSO (referência Órbita). Trocar o espaço da foto pela foto do Daniel (PNG sem fundo, camiseta Pro Creator, celular com o app aberto) e confirmar os 3 números. -->
+  <section class="section np-maker" id="quem-faz" data-pc-section="quem_faz">
+    <div class="container">
+      <div class="np-maker-card" data-reveal>
+        <div class="np-maker-copy">
+          <span class="np-maker-tag">Feito com quem vive disso</span>
+          <h2 class="np-maker-title">Feito para quem vende serviço, <strong>ouvindo quem usa.</strong></h2>
+          <p>As melhorias do Pro Creator nascem dos pedidos de clientes reais, feitos pelo chat dentro do app.</p>
+        </div>
+        <div class="np-maker-photo" aria-hidden="true">
+          <span>Foto do Daniel<br><small>PNG sem fundo, com a camiseta do Pro Creator e o celular com o app aberto</small></span>
+        </div>
+        <div class="np-maker-side">
+          <ul class="np-maker-stats">
+            <li><b>+580</b><span>contas criadas</span></li>
+            <li><b>4,8 de 5</b><span>nas avaliações do app</span></li>
+            <li><b>Chat no app</b><span>atendimento direto</span></li>
+          </ul>
+          <a class="btn btn-primary" data-plan="vitalicio" data-value="67.90" data-pc-cta="quem_faz" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer">Começar agora <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+          <p class="np-maker-sign"><b>Daniel</b><span>Criador do Pro Creator</span></p>
+        </div>
       </div>
     </div>
   </section>
