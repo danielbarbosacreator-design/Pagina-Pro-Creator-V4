@@ -763,3 +763,51 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .np-maker-stats b{font-size:1rem;white-space:nowrap}
   .np-maker-stats span{font-size:.76rem}
 }
+/* 29/12 15h30: Recursos, Depoimentos e Sua marca mais compactos no celular */
+@media (max-width:767px){
+  .solutions,.testimonials,.audience{padding:40px 0}
+  /* Recursos: ícone ao lado do título, desenhos menores */
+  .solutions .section-head{margin-bottom:18px}
+  .solutions .bento{gap:8px}
+  .solutions .card{padding:14px;gap:6px}
+  .solutions .card:not(.card-split),.solutions .card-split .card-copy{display:grid;grid-template-columns:34px 1fr;column-gap:12px;row-gap:6px;align-items:center}
+  .solutions .card-split{gap:8px}
+  .solutions .tile{width:34px;height:34px;margin:0;border-radius:9px}
+  .solutions .tile .icon{width:18px;height:18px}
+  .solutions .card h3{font-size:1rem;line-height:1.25;margin:0}
+  .solutions .card p{grid-column:1/-1;font-size:13.5px;line-height:1.45;max-width:none;margin:0}
+  .solutions .card-media{grid-column:1/-1;height:108px;margin:4px -15px -15px 14px}
+  .solutions .notify{height:112px;margin:0 -15px -15px}
+  .solutions .notify-item{padding:8px 10px;gap:10px}
+  .solutions .notify-item .ni-logo{width:30px;height:30px;border-radius:8px}
+  .solutions .notify-item .ni-logo img{width:15px}
+  .solutions .notify-item p{font-size:12.5px;line-height:1.3}
+  .solutions .notify-track>*{margin-bottom:8px}
+  .solutions .flow{max-width:136px;margin:-2px auto -4px}
+  .card-blue .card-mark{width:180px;right:-40px;bottom:-50px}
+  /* Depoimentos: cartões mais baixos */
+  .testimonials .section-head{margin-bottom:10px}
+  .t-score{margin-top:4px;font-size:13px;gap:6px}
+  .t-score .t-stars{font-size:14px}
+  .t-grid-real{gap:10px}
+  .t-grid-real .t-card{padding:16px;gap:10px}
+  .t-feature .t-stars{font-size:14px}
+  .t-card blockquote{font-size:15px;line-height:1.45}
+  .t-card blockquote::before{font-size:30px;margin-bottom:4px}
+  .t-card figcaption{padding-top:10px;gap:10px}
+  .t-avatar{width:36px;height:36px}
+  .t-who span{font-size:12.5px}
+  .t-num{font-size:11px}
+  .t-rate{padding:6px 0;gap:10px}
+  .t-rate img{width:30px;height:30px}
+  .t-rate-name{font-size:13.5px}
+  .t-rate .t-stars{font-size:12px}
+  .t-cta{margin-top:20px;gap:4px}
+  .t-cta h3{font-size:1.1rem}
+  /* Sua marca: textos menores e menos espaço */
+  .audience .section-head{gap:12px}
+  .audience .lead{font-size:15px;line-height:1.5}
+  .audience .lead.np-ideal{font-size:14px;line-height:1.5}
+  .np-docs{margin-top:16px}
+  .np-docs-note{margin-top:10px}
+}
