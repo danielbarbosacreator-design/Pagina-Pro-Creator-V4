@@ -512,3 +512,62 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .t-rate .t-stars{font-size:15px;letter-spacing:1px}
 @media (max-width:900px){.t-grid-real{grid-template-columns:1fr}}
 @media (max-width:767px){.t-feature blockquote{font-size:17px}.t-proof .proof-avatars img{width:32px;height:32px;margin-left:-8px}}
+
+/* ===== Hero v2 (teste 28/12): promessa concreta + preço e botão na 1ª tela; vídeo logo abaixo ===== */
+.hero-v2 .hv2-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;text-align:left}
+.hero-v2 .hero-seal{display:inline-block;margin:0 0 18px;font-size:12px;letter-spacing:.1em;padding:7px 14px;text-transform:uppercase}
+.hero-v2 .hv2-title{font-size:clamp(2.3rem,3.6vw,3.35rem);font-weight:300;line-height:1.08;letter-spacing:-.025em;margin:0 0 16px;text-wrap:balance}
+.hero-v2 .hv2-title strong{display:block;font-weight:600}
+.hero-v2 .hv2-sub{font-size:1.15rem;line-height:1.5;color:var(--pc-fg2);margin:0 0 26px;max-width:34em}
+.hero-v2 .hv2-buy{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin:0 0 18px}
+.hero-v2 .hv2-price{display:flex;align-items:center;gap:12px;margin:0}
+.hero-v2 .hv2-price b{font-size:2.3rem;font-weight:700;letter-spacing:-.02em;color:#fff;white-space:nowrap}
+.hero-v2 .hv2-price span{font-size:.85rem;line-height:1.3;color:var(--pc-fg2);border-left:1px solid var(--pc-line);padding-left:12px}
+.hero-v2 .hv2-btn{--h:54px;min-height:54px;font-size:16px;padding:0 58px 0 24px}
+.hero-v2 .hv2-trust{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.9rem;color:var(--pc-fg2)}
+.hero-v2 .hv2-trust li{display:flex;align-items:center;gap:6px}
+.hero-v2 .hv2-trust .icon{width:16px;height:16px;stroke:var(--pc-green);fill:none;stroke-width:2.4}
+/* celular ilustrativo da proposta */
+.hero-v2 .hv2-phone{position:relative;justify-self:center;width:300px}
+.hero-v2 .hv2-frame{text-align:left;background:#fff;border-radius:34px;border:8px solid #1b2a44;box-shadow:0 30px 70px -20px rgba(0,0,0,.75),0 0 0 1px rgba(72,146,255,.25);overflow:hidden;color:#0f1b2d}
+.hero-v2 .hv2-cover{background:linear-gradient(135deg,#3b7bff,#1f5fe6);color:#fff;padding:22px 20px 20px;display:flex;flex-direction:column;gap:8px}
+.hero-v2 .hv2-logo{width:46px;height:46px;border-radius:12px;background:#fff;color:#1f5fe6;font-size:9px;font-weight:800;line-height:1.05;display:flex;align-items:center;justify-content:center;text-align:center;letter-spacing:.04em}
+.hero-v2 .hv2-num{align-self:flex-start;border:1px solid rgba(255,255,255,.7);border-radius:99px;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;padding:4px 9px;margin-top:6px}
+.hero-v2 .hv2-ptitle{font-size:1.35rem;line-height:1.15;margin-top:18px}
+.hero-v2 .hv2-for{font-size:.8rem;opacity:.9}
+.hero-v2 .hv2-body{padding:16px 18px 20px;display:flex;flex-direction:column;gap:10px}
+.hero-v2 .hv2-item,.hero-v2 .hv2-total{display:flex;justify-content:space-between;gap:10px;font-size:.8rem}
+.hero-v2 .hv2-item{color:#46546b;padding-bottom:9px;border-bottom:1px solid #edf0f5}
+.hero-v2 .hv2-item b{color:#0f1b2d;white-space:nowrap}
+.hero-v2 .hv2-total{font-size:.95rem;font-weight:700;padding-top:2px}
+.hero-v2 .hv2-total b{color:#1f5fe6}
+.hero-v2 .hv2-accept{display:block;text-align:center;background:#16a34a;color:#fff;border-radius:10px;padding:11px;font-size:.85rem;font-weight:700;margin-top:4px}
+.hero-v2 .hv2-toast{position:absolute;display:flex;align-items:center;gap:10px;background:rgba(20,36,62,.96);border:1px solid var(--pc-line);border-radius:14px;padding:10px 14px;box-shadow:var(--shadow);font-size:.78rem;color:var(--pc-fg2);white-space:nowrap}
+.hero-v2 .hv2-toast b{display:block;color:#fff;font-size:.82rem}
+.hero-v2 .hv2-toast .icon{width:20px;height:20px;fill:none;stroke-width:2;flex:none}
+.hero-v2 .hv2-t1{top:-22px;left:-110px}.hero-v2 .hv2-t1 .icon{stroke:var(--pc-blue2)}
+.hero-v2 .hv2-t2{bottom:-24px;right:-100px}.hero-v2 .hv2-t2 .icon{stroke:var(--pc-green)}
+/* vídeo abaixo */
+.hero-v2 .hv2-video{margin-top:56px;display:flex;flex-direction:column;align-items:center}
+.hero-v2 .hv2-vtitle{font-size:1rem;font-weight:600;color:#fff;margin:0 0 14px}
+.hero-v2 .hv2-vtitle span{color:var(--pc-fg2);font-weight:400}
+.hero-v2 .hv2-video .hero-visual-video{width:100%;max-width:560px;margin:0}
+.hero-v2 .hv2-video .float-card{display:none}
+@media (max-width:1024px){
+  .hero-v2 .hv2-grid{grid-template-columns:1fr;gap:28px;text-align:center}
+  .hero-v2 .hv2-sub{margin-inline:auto}
+  .hero-v2 .hv2-buy,.hero-v2 .hv2-trust{justify-content:center}
+  .hero-v2 .hv2-t1{left:-70px}.hero-v2 .hv2-t2{right:-60px}
+}
+@media (max-width:767px){
+  .hero-v2 .hero-seal{font-size:10.5px;letter-spacing:.07em;padding:6px 11px;margin-bottom:12px}
+  .hero-v2 .hv2-title{font-size:clamp(1.75rem,8vw,2.15rem);margin-bottom:10px}
+  .hero-v2 .hv2-sub{font-size:1rem;margin-bottom:18px}
+  .hero-v2 .hv2-buy{flex-direction:column;gap:12px;margin-bottom:14px}
+  .hero-v2 .hv2-price b{font-size:2rem}
+  .hero-v2 .hv2-btn{width:100%;justify-content:center;padding:0 52px 0 18px}
+  .hero-v2 .hv2-trust{font-size:.82rem;gap:6px 12px}
+  .hero-v2 .hv2-phone{width:250px}
+  .hero-v2 .hv2-phone{margin-top:14px}.hero-v2 .hv2-t1{left:-30px;top:-26px}.hero-v2 .hv2-t2{right:-26px;bottom:-22px}
+  .hero-v2 .hv2-video{margin-top:36px}
+}

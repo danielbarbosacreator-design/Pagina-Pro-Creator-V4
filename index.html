@@ -41,7 +41,7 @@
 @font-face{font-family:'Albert Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/albert-sans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 </style>
 <link rel="stylesheet" href="assets/css/style.css?v=20261218b">
-<link rel="stylesheet" href="assets/css/home-dark.css?v=20261218b">
+<link rel="stylesheet" href="assets/css/home-dark.css?v=20261228h2">
 <style>
 #pc-loader{position:fixed;inset:0;z-index:10000;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .35s ease,visibility .35s}
 #pc-loader.done{opacity:0;visibility:hidden}
@@ -136,11 +136,44 @@ fbq('init','912571467763616');fbq('track','PageView');
 <main>
 
   <!-- HERO -->
-  <section class="hero" id="inicio" data-pc-section="hero">
-    <div class="container hero-stack">
-        <span class="hero-seal">Licença Vitalícia • Pagamento único</span>
-        <h1 class="h1">O sistema comercial da sua empresa. <strong>Com a sua marca.</strong></h1>
-        <p class="hero-sub">Pague uma única vez. Use todos os dias.</p>
+  <section class="hero hero-v2" id="inicio" data-pc-section="hero">
+    <div class="container hv2-grid">
+      <div class="hv2-copy">
+        <span class="hero-seal">Para quem vende serviço • Licença Vitalícia</span>
+        <h1 class="h1 hv2-title">Mande orçamentos com a sua logo e <strong>feche mais serviços.</strong></h1>
+        <p class="hv2-sub">Proposta, contrato e recibo prontos em minutos, pelo celular. Você vê quando o cliente abriu, e ele aprova pelo link.</p>
+        <div class="hv2-buy">
+          <p class="hv2-price"><b>R$ 67,90</b><span>uma única vez<br>sem mensalidade</span></p>
+          <a class="btn btn-primary btn-nowrap hv2-btn" data-plan="vitalicio" data-value="67.90" data-pc-cta="hero" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer">Quero meus orçamentos assim <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        </div>
+        <ul class="hv2-trust">
+          <li><svg class="icon"><use href="#i-check"/></svg>Acesso na hora</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Garantia de 7 dias</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Atendimento no chat do app</li>
+        </ul>
+      </div>
+      <div class="hv2-phone" aria-hidden="true">
+        <div class="hv2-frame">
+          <div class="hv2-cover">
+            <span class="hv2-logo">SUA<br>LOGO</span>
+            <span class="hv2-num">Proposta nº 012</span>
+            <b class="hv2-ptitle">Instalação de câmeras</b>
+            <span class="hv2-for">Preparada para <b>Mercado Bom Preço</b></span>
+          </div>
+          <div class="hv2-body">
+            <div class="hv2-item"><span>4 câmeras Full HD</span><b>R$ 2.600,00</b></div>
+            <div class="hv2-item"><span>Gravador + HD 1 TB</span><b>R$ 1.450,00</b></div>
+            <div class="hv2-item"><span>Instalação e configuração</span><b>R$ 800,00</b></div>
+            <div class="hv2-total"><span>Total</span><b>R$ 4.850,00</b></div>
+            <span class="hv2-accept">Aceitar proposta</span>
+          </div>
+        </div>
+        <div class="hv2-toast hv2-t1"><svg class="icon"><use href="#i-eye"/></svg><span><b>Cliente abriu sua proposta</b>agora</span></div>
+        <div class="hv2-toast hv2-t2"><svg class="icon"><use href="#i-check"/></svg><span><b>Proposta aprovada</b>R$ 4.850,00</span></div>
+      </div>
+    </div>
+    <div class="container hv2-video">
+      <p class="hv2-vtitle">Veja o sistema funcionando <span>(4 min)</span></p>
       <div class="hero-visual hero-visual-video" id="vsl">
         <div class="hero-video" data-vsl>
           <video data-vsl-video muted playsinline preload="none" width="1280" height="1372" poster="assets/img/vsl-hero.webp?v=2" aria-label="Demonstração do Pro Creator">
@@ -175,11 +208,6 @@ fbq('init','912571467763616');fbq('track','PageView');
           <div class="fc-sub">Último acesso há 2 min</div>
         </div>
       </div>
-        <div class="hero-actions">
-          <a class="btn btn-primary btn-nowrap" data-plan="vitalicio" data-value="67.90" data-pc-cta="hero" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer">Garantir minha Licença Vitalícia <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
-        </div>
-        <p class="hero-price" aria-label="R$ 67,90, Licença Vitalícia, pagamento único"><b>R$ 67,90</b><span><em>Licença Vitalícia</em><i aria-hidden="true"> • </i><em>Pagamento único</em></span></p>
-        <p class="microcopy hero-trust"><span>Acesso imediato</span> • <span>Garantia de 7 dias</span><i class="sep-sm"> • </i><span class="trust-l2">Sem mensalidade obrigatória</span></p>
     </div>
   </section>
 
