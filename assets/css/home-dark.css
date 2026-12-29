@@ -754,3 +754,12 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .np-maker-photo.is-card{margin:-24px 0}
 .np-maker-photo.is-card img{max-width:190px;border-radius:18px}
 @media (max-width:1024px){.np-maker-card{grid-template-columns:clamp(96px,27%,160px) 1fr}.np-maker-photo.is-card img{max-width:100%;border-radius:12px}}
+/* 29/12 15h: bloco do fim SEM foto, compacto */
+.np-maker-card{grid-template-columns:1.3fr 1fr;gap:32px;padding:40px 48px}
+@media (max-width:1024px){
+  .np-maker-card{grid-template-columns:1fr;grid-template-areas:"copy" "stats" "btn";text-align:center;padding:28px 18px 24px;gap:20px}
+  .np-maker-stats{display:grid;grid-template-columns:1fr 1fr 1.2fr;gap:8px;width:100%}
+  .np-maker-stats li{align-items:center;justify-content:center;text-align:center;background:rgba(8,15,31,.35);border:1px solid rgba(72,146,255,.25);border-radius:14px;padding:12px 6px}
+  .np-maker-stats b{font-size:1rem;white-space:nowrap}
+  .np-maker-stats span{font-size:.76rem}
+}
