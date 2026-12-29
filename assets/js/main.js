@@ -220,14 +220,14 @@
   ['#planos', '#comecar', '.footer'].forEach(function (sel) { var el = document.querySelector(sel); if (el) bo.observe(el); });
 })();
 
-/* Carrossel "pessoas usando": as fotos andam de lado, então carregam todas quando a seção chega perto (sem isso, as que estão fora da faixa ficariam em branco). */
+/* Faixas que andam sozinhas (pessoas usando e exemplos de documentos): as imagens andam de lado, então carregam todas quando a seção chega perto (sem isso, as que estão fora da faixa ficariam em branco). */
 (function () {
-  var s = document.querySelector('.np-people');
-  if (!s) return;
-  function go() { s.querySelectorAll('img[loading="lazy"]').forEach(function (i) { i.loading = 'eager'; }); }
-  if (!('IntersectionObserver' in window)) { go(); return; }
-  var o = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { go(); o.disconnect(); } }, { rootMargin: '600px 0px' });
-  o.observe(s);
+  document.querySelectorAll('.np-people, .np-docs').forEach(function (s) {
+    function go() { s.querySelectorAll('img[loading="lazy"]').forEach(function (i) { i.loading = 'eager'; }); }
+    if (!('IntersectionObserver' in window)) { go(); return; }
+    var o = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { go(); o.disconnect(); } }, { rootMargin: '600px 0px' });
+    o.observe(s);
+  });
 })();
 
 /* As UTMs do anúncio vão para o link da Greenn pelo cookies.js (bloco "Origem da visita"), que roda em todas as páginas. */
