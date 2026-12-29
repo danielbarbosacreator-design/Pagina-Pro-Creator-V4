@@ -698,3 +698,6 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .np-maker-side{align-items:center;text-align:center}
   .np-maker-stats li{justify-content:center}
 }
+.np-maker-photo{min-height:0;border:0;background:none;padding:0;border-radius:0;align-self:end;margin:-120px 0 -44px;display:block}
+.np-maker-photo img{display:block;width:100%;max-width:360px;height:auto;margin:0 auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))}
+@media (max-width:1024px){.np-maker-photo{margin:0 auto;width:min(300px,86%)}.np-maker-card{padding-bottom:0}}
