@@ -923,3 +923,25 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .header{background:transparent;border-bottom-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 @media (max-width:1024px){.header.is-scrolled{background:transparent;border-color:transparent;box-shadow:none}}
 @media (min-width:1025px){.header.is-scrolled{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
+/* 29/12 16h50: revisão de fluidez (só layout): mesmo ritmo entre seções, "Como funciona" centralizado como as demais, quebras de linha sem palavra sozinha */
+.how .container{text-align:center}
+.how .h2{margin-inline:auto}
+.how .step{text-align:left}
+.how-cta{justify-content:center;align-items:center}
+.np-people-count,.np-docs-note,.np-ba li,.t-cta h3{text-wrap:balance}
+@media (max-width:767px){
+  .np-pain{padding:40px 0 40px}
+  .np-devices{padding:40px 0 40px}
+  .np-faq{padding:40px 0 32px}
+  .np-maker{padding-top:12px}
+  .final{padding-top:24px}
+}
+/* Computador e tablet: menos vazio entre as seções; títulos sem palavra sozinha; chamado final na mesma largura do resto */
+.h2,.np-maker-title{text-wrap:balance}
+@media (min-width:768px){
+  .section{padding:clamp(64px,7vw,96px) 0}
+  .np-maker{padding-top:24px}
+  .final{padding:24px 0 clamp(56px,6vw,80px)}
+  .final .container{max-width:var(--container)}
+}
+@media (min-width:768px){.np-offer{padding-bottom:40px}}
