@@ -919,3 +919,7 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .header .container{position:relative;justify-content:center}
 .header-cta{position:absolute;right:24px;top:50%;transform:translateY(-50%)}
 @media (max-width:1024px){.header-cta{display:none}}
+/* 29/12 16h15: topo sem faixa escura e sem linha (mesmo fundo da página). No computador o fundo só aparece depois de rolar. */
+.header{background:transparent;border-bottom-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+@media (max-width:1024px){.header.is-scrolled{background:transparent;border-color:transparent;box-shadow:none}}
+@media (min-width:1025px){.header.is-scrolled{-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}}
