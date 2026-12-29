@@ -701,3 +701,12 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .np-maker-photo{min-height:0;border:0;background:none;padding:0;border-radius:0;align-self:end;margin:-120px 0 -44px;display:block}
 .np-maker-photo img{display:block;width:100%;max-width:360px;height:auto;margin:0 auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.45))}
 @media (max-width:1024px){.np-maker-photo{margin:0 auto;width:min(300px,86%)}.np-maker-card{padding-bottom:0}}
+/* Fotos de uso (bloco "Começa no celular") */
+.np-uso{list-style:none;margin:10px auto 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;width:100%;max-width:920px}
+.np-uso li{border-radius:16px;overflow:hidden;border:1px solid var(--pc-line);background:var(--pc-card);aspect-ratio:9/16}
+.np-uso img{display:block;width:100%;height:100%;object-fit:cover}
+.np-uso-note{margin:-6px 0 0;font-size:11.5px;color:var(--muted)}
+@media (max-width:767px){.np-uso{gap:6px;margin-top:4px}.np-uso li{border-radius:10px}}
+.np-maker-photo.is-card{align-self:center;margin:-70px 0 -70px}
+.np-maker-photo.is-card img{border-radius:22px;max-width:340px;box-shadow:0 30px 60px -24px rgba(0,0,0,.7);filter:none}
+@media (max-width:1024px){.np-maker-photo.is-card{margin:0 auto 26px}}
