@@ -811,3 +811,73 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .np-docs{margin-top:16px}
   .np-docs-note{margin-top:10px}
 }
+/* 29/12 15h40: oferta, bloco do fim, dúvidas, chamado final e rodapé mais compactos no celular (só layout, sem tirar conteúdo) */
+@media (max-width:767px){
+  .np-offer{padding:40px 0 28px}
+  .np-maker{padding:0 0 8px}
+  .np-faq{padding:32px 0 24px}
+  /* Oferta */
+  .np-offer .section-head{margin-bottom:0;gap:10px}
+  .np-offer .h2{font-size:1.5rem}
+  .np-offer .lead{font-size:14.5px;line-height:1.45}
+  .plan-lifetime{margin-top:18px;gap:14px;padding:20px 18px}
+  .plan-lifetime-main{gap:12px}
+  .plan-lifetime .plan-name h3{font-size:1.4rem}
+  .plan-lifetime .price .int{font-size:2.9rem}
+  .plan-assure{font-size:12px;line-height:1.4}
+  .plan-lifetime-side{gap:12px}
+  .plan-lifetime-side ul{gap:8px;padding-bottom:14px}
+  .plan li{font-size:14px;line-height:1.35;gap:8px}
+  .plan li .icon{width:16px;height:16px}
+  .plan-limits{padding:12px;gap:8px}
+  .plan-limits-title{font-size:11.5px}
+  .limit-grid.limit-grid-5{grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+  .limit-grid.limit-grid-5 div{grid-column:span 2;align-items:center;justify-content:center;text-align:center;background:rgba(255,255,255,.04);border:1px solid var(--pc-line);border-radius:10px;padding:8px 4px}
+  .limit-grid.limit-grid-5 div:nth-child(n+4){grid-column:span 3}
+  .limit-grid b{font-size:1.15rem}
+  .limit-grid b.lim-word{font-size:1.05rem;line-height:1.1}
+  .limit-grid span{font-size:11px;line-height:1.25}
+  .np-guarantee{margin-top:12px;padding:12px 14px;gap:12px;align-items:center}
+  .np-guarantee p{font-size:13px;line-height:1.45}
+  .np-g-seal{width:46px;height:46px;font-size:9.5px}
+  .np-g-seal b{font-size:1.15rem;margin-bottom:0}
+  /* Bloco do fim */
+  .np-maker-card{padding:22px 16px 20px;gap:14px;border-radius:22px}
+  .np-maker-tag{font-size:10.5px;padding:5px 11px;margin-bottom:10px}
+  .np-maker-title{font-size:1.4rem;margin-bottom:8px}
+  .np-maker-copy p{font-size:14px;line-height:1.45}
+  .np-maker-stats li{padding:9px 4px}
+  /* Dúvidas */
+  .np-faq .faq-head{gap:10px;margin-bottom:14px}
+  .np-faq .h2{font-size:1.45rem}
+  .faq-list{border-top:0}
+  .faq-item{padding:0 14px;margin-bottom:8px;border-radius:10px}
+  .faq-item summary{padding:12px 0;font-size:14.5px;line-height:1.35;gap:12px}
+  .faq-item summary .pm{width:28px;height:28px}
+  .faq-item summary .pm .icon{width:15px;height:15px}
+  .faq-item p{font-size:14px;line-height:1.5;padding:0 0 14px}
+  /* Chamado final */
+  .final{padding:8px 0 32px}
+  .final .container{gap:12px;padding:26px 18px}
+  .final .h2{font-size:1.45rem}
+  .final .lead{font-size:14.5px;line-height:1.45}
+  .final .microcopy{font-size:12px}
+  /* Rodapé: marca em cima e 2 colunas alinhadas */
+  .footer{padding:30px 0 22px}
+  .footer-grid{grid-template-columns:1fr 1fr;grid-template-areas:"brand brand" "nav canais" "nav legal";gap:16px 20px}
+  .footer-brand{grid-area:brand}
+  .footer-col:nth-child(2){grid-area:nav}
+  .footer-col:nth-child(3){grid-area:canais}
+  .footer-col:nth-child(4){grid-area:legal}
+  .footer-brand img{width:150px}
+  .footer-brand p{margin-top:10px;font-size:13.5px;line-height:1.5}
+  .footer-col h4{margin:0 0 4px;font-size:14px}
+  .footer-col a{font-size:13.5px;padding:4px 0}
+  .footer-bottom{margin-top:20px;padding-top:14px;font-size:12px;line-height:1.5}
+  .np-maker-copy p,.final .lead{text-wrap:balance}
+  .plan-assure span{white-space:nowrap}
+  .footer-cnpj{display:block}
+  .final .container{width:auto;margin-inline:24px;padding:24px 16px}
+  .final .h2{font-size:1.32rem}
+  .final .microcopy{font-size:11.5px}
+}
