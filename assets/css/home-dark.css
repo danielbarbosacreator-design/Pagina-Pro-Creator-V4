@@ -915,3 +915,7 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .sticky-cta .btn{min-height:44px;font-size:14.5px}
   body.has-sticky-cta{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
 }
+/* 29/12 16h10: logo centralizada no topo (computador: botão continua à direita) */
+.header .container{position:relative;justify-content:center}
+.header-cta{position:absolute;right:24px;top:50%;transform:translateY(-50%)}
+@media (max-width:1024px){.header-cta{display:none}}
