@@ -749,3 +749,8 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .np-maker-stats span{font-size:.9rem;line-height:1.3}
   .np-maker-side .btn{grid-area:btn;justify-self:center}
 }
+/* 29/12 14h50: foto do bloco do fim menor */
+.np-maker-card{grid-template-columns:1fr 190px 1fr}
+.np-maker-photo.is-card{margin:-24px 0}
+.np-maker-photo.is-card img{max-width:190px;border-radius:18px}
+@media (max-width:1024px){.np-maker-card{grid-template-columns:clamp(96px,27%,160px) 1fr}.np-maker-photo.is-card img{max-width:100%;border-radius:12px}}
