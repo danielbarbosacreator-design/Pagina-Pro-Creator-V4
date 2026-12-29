@@ -575,11 +575,19 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .hv2-video-sec .hero-video{aspect-ratio:1280/1372;max-width:100%}
 @media (max-width:767px){.hv2-video-sec .hero-video .vsl-unmute{top:auto;bottom:16px;right:auto;left:50%;transform:translateX(-50%)}}
 .hv2-video-sec .hero-video video{object-fit:contain;background:#fff}
-/* 3 aparelhos no topo (computador atrás, tablet à esquerda, celular à direita) */
-.hero-v2 .hv2-devices{position:relative;width:100%;max-width:620px;justify-self:end;padding:0 4% 12% 8%}
-.hero-v2 .hv2-dev{display:block;height:auto;filter:drop-shadow(0 26px 40px rgba(0,0,0,.55))}
-.hero-v2 .hv2-dev-pc{width:100%}
-.hero-v2 .hv2-dev-tab{position:absolute;left:0;bottom:0;width:44%}
-.hero-v2 .hv2-dev-cel{position:absolute;right:0;bottom:-2%;width:22%}
-@media (max-width:1024px){.hero-v2 .hv2-devices{justify-self:center}}
-@media (max-width:767px){.hero-v2 .hv2-devices{display:none}}
+/* Mockup do topo: uma imagem com os 3 aparelhos */
+.hero-v2 .hv2-devices{position:relative;width:100%;max-width:700px;justify-self:end}
+.hero-v2 .hv2-dev-all{display:block;width:100%;height:auto}
+@media (max-width:1024px){.hero-v2 .hv2-devices{justify-self:center;max-width:640px}}
+@media (max-width:767px){.hero-v2 .hv2-devices{max-width:420px;margin:6px auto 0}}
+
+/* Depoimentos v2: nota geral + 3 cartões */
+.t-score{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 0 0;color:#B8C4D9;font-size:15px}
+.t-score b{color:#fff;font-weight:600}
+.t-grid-3{grid-template-columns:repeat(3,1fr);align-items:stretch;max-width:1120px;margin:0 auto}
+.t-grid-3 .t-card{width:auto}
+.t-grid-3 blockquote{font-size:17px;line-height:1.55;color:#0B1B33}
+.t-initials{display:grid;place-items:center;background:#E8F2FF;color:#1688FF;font-weight:700;font-size:16px}
+.t-src{font-style:normal;font-size:12px;color:#8A97AD}
+@media (max-width:900px){.t-grid-3{grid-template-columns:1fr;max-width:560px}}
+@media (max-width:767px){.t-grid-3{gap:12px}.t-grid-3 blockquote{font-size:15.5px}.t-score{font-size:14px}}
