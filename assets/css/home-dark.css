@@ -710,3 +710,5 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 .np-maker-photo.is-card{align-self:center;margin:-70px 0 -70px}
 .np-maker-photo.is-card img{border-radius:22px;max-width:340px;box-shadow:0 30px 60px -24px rgba(0,0,0,.7);filter:none}
 @media (max-width:1024px){.np-maker-photo.is-card{margin:0 auto 26px}}
+.np-maker-photo.is-card img{max-width:300px}
+@media (max-width:1024px){.np-maker-photo.is-card img{max-width:280px}}
