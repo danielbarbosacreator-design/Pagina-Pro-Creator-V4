@@ -192,28 +192,6 @@
       video.pause();
     }
   });
-
-  /* Minutagem embaixo do vídeo (02/01): tocar num trecho pula para aquele segundo, já com som.
-     O trecho que está passando fica marcado. Pixel: vsl_chapter com o segundo escolhido. */
-  var seeks = document.querySelectorAll('[data-vsl-seek]');
-  function seekTo(t) {
-    if (video.readyState >= 1) video.currentTime = t;
-    else video.addEventListener('loadedmetadata', function () { video.currentTime = t; }, { once: true });
-  }
-  seeks.forEach(function (b) {
-    b.addEventListener('click', function () {
-      var t = parseFloat(b.getAttribute('data-vsl-seek')) || 0;
-      try { if (window.fbq) window.fbq('trackCustom', 'vsl_chapter', { at: t }); } catch (e) {}
-      if (!withSound) { startAt = t; activate(); seekTo(t); }
-      else { vsl.classList.remove('is-ended'); seekTo(t); var q = video.play(); if (q && q.catch) q.catch(function () {}); }
-    });
-  });
-  if (seeks.length) video.addEventListener('timeupdate', function () {
-    if (!withSound) return;
-    var cur = null;
-    seeks.forEach(function (b) { if (parseFloat(b.getAttribute('data-vsl-seek')) <= video.currentTime + 0.5) cur = b; });
-    seeks.forEach(function (b) { if (b === cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
-  });
 })();
 
 /* Botão de compra fixo no celular: aparece depois que o botão do topo sai da tela e some
@@ -240,16 +218,6 @@
     sync();
   }, { rootMargin: '0px 0px -10% 0px' });
   ['#planos', '#comecar', '.footer'].forEach(function (sel) { var el = document.querySelector(sel); if (el) bo.observe(el); });
-})();
-
-/* Faixas que andam sozinhas (pessoas usando e exemplos de documentos): as imagens andam de lado, então carregam todas quando a seção chega perto (sem isso, as que estão fora da faixa ficariam em branco). */
-(function () {
-  document.querySelectorAll('.np-people, .np-docs').forEach(function (s) {
-    function go() { s.querySelectorAll('img[loading="lazy"]').forEach(function (i) { i.loading = 'eager'; }); }
-    if (!('IntersectionObserver' in window)) { go(); return; }
-    var o = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { go(); o.disconnect(); } }, { rootMargin: '600px 0px' });
-    o.observe(s);
-  });
 })();
 
 /* As UTMs do anúncio vão para o link da Greenn pelo cookies.js (bloco "Origem da visita"), que roda em todas as páginas. */
