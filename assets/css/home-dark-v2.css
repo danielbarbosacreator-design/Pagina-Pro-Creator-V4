@@ -1012,3 +1012,12 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 @keyframes pcCtaPulse{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(22,136,255,.6)}45%{transform:scale(1.045)}100%{transform:scale(1);box-shadow:0 0 0 16px rgba(22,136,255,0)}}
 .hv2-cel-cta .btn.is-pulse{animation:pcCtaPulse 1.1s ease-out 2}
 @media (prefers-reduced-motion:reduce){.hv2-cel-cta .btn.is-pulse{animation:none}}
+/* 02/01 16h: no iPhone (Safari e navegador do Instagram/Facebook, que usam o mesmo motor) a caixa do vídeo
+   ficava com largura 0: o Safari não tira a largura da proporção (aspect-ratio) numa caixa flex com largura auto.
+   Agora a largura é calculada direto da altura (720/1472), sem depender do aspect-ratio. */
+.hv2-cel-sec .hero-video{--celh:min(66vh,640px);height:var(--celh);width:calc(var(--celh) * 720 / 1472);flex:none}
+@supports (height:1svh){.hv2-cel-sec .hero-video{--celh:min(66svh,640px)}}
+@media (max-width:767px){
+  .hv2-cel-sec .hero-video{--celh:min(60vh,520px)}
+  @supports (height:1svh){.hv2-cel-sec .hero-video{--celh:min(60svh,520px)}}
+}
