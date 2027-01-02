@@ -41,7 +41,7 @@
 @font-face{font-family:'Albert Sans';font-style:normal;font-weight:700;font-display:swap;src:url(assets/fonts/albert-sans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 </style>
 <link rel="stylesheet" href="assets/css/style.css?v=20261218b">
-<link rel="stylesheet" href="assets/css/home-dark.css?v=20261229x">
+<link rel="stylesheet" href="assets/css/home-dark.css?v=20270102e">
 <style>
 #pc-loader{position:fixed;inset:0;z-index:10000;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .35s ease,visibility .35s}
 #pc-loader.done{opacity:0;visibility:hidden}
@@ -194,6 +194,20 @@ fbq('init','912571467763616');fbq('track','PageView');
           <div class="fc-sub">Último acesso há 2 min</div>
         </div>
       </div>
+      <nav class="vsl-chapters" aria-label="Trechos do vídeo">
+        <p class="vsl-chapters-t">Pule direto para o trecho:</p>
+        <ul>
+          <li><button type="button" data-vsl-seek="0"><b>0:00</b> Visão geral</button></li>
+          <li><button type="button" data-vsl-seek="20"><b>0:20</b> Clientes</button></li>
+          <li><button type="button" data-vsl-seek="37"><b>0:37</b> Propostas</button></li>
+          <li><button type="button" data-vsl-seek="57"><b>0:57</b> Contratos</button></li>
+          <li><button type="button" data-vsl-seek="97"><b>1:37</b> Ordem de serviço</button></li>
+          <li><button type="button" data-vsl-seek="111"><b>1:51</b> Recibos</button></li>
+          <li><button type="button" data-vsl-seek="121"><b>2:01</b> Precificação</button></li>
+          <li><button type="button" data-vsl-seek="172"><b>2:52</b> Financeiro</button></li>
+          <li><button type="button" data-vsl-seek="240"><b>4:00</b> Preço</button></li>
+        </ul>
+      </nav>
     </div>
   </section>
 
@@ -204,30 +218,18 @@ fbq('init','912571467763616');fbq('track','PageView');
       <div class="np-people-rail">
         <ul>
           <li><img src="assets/img/pessoas-01-480.webp?v=1" srcset="assets/img/pessoas-01-280.webp?v=1 280w, assets/img/pessoas-01-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional com o Pro Creator aberto no notebook e no celular" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-02-480.webp?v=1" srcset="assets/img/pessoas-02-280.webp?v=1 280w, assets/img/pessoas-02-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Prestador de serviço anotando no escritório, com o notebook aberto" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-03-480.webp?v=1" srcset="assets/img/pessoas-03-280.webp?v=1 280w, assets/img/pessoas-03-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Prestador de serviço no escritório com o Pro Creator no computador e no celular" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-04-480.webp?v=1" srcset="assets/img/pessoas-04-280.webp?v=1 280w, assets/img/pessoas-04-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Técnico dentro do carro de serviço, olhando o celular" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-05-480.webp?v=1" srcset="assets/img/pessoas-05-280.webp?v=1 280w, assets/img/pessoas-05-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Notebook com o painel do Pro Creator e o aviso de proposta visualizada" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-06-480.webp?v=1" srcset="assets/img/pessoas-06-280.webp?v=1 280w, assets/img/pessoas-06-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional revisando anotações ao lado do notebook" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-07-480.webp?v=1" srcset="assets/img/pessoas-07-280.webp?v=1 280w, assets/img/pessoas-07-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional usando o Pro Creator no computador e no celular" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-08-480.webp?v=1" srcset="assets/img/pessoas-08-280.webp?v=1 280w, assets/img/pessoas-08-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional no escritório olhando o celular, com o notebook ao lado" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-09-480.webp?v=1" srcset="assets/img/pessoas-09-280.webp?v=1 280w, assets/img/pessoas-09-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Celular com a tela inicial do Pro Creator" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-10-480.webp?v=1" srcset="assets/img/pessoas-10-280.webp?v=1 280w, assets/img/pessoas-10-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Dupla revisando um orçamento no café, com o notebook aberto" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-11-480.webp?v=1" srcset="assets/img/pessoas-11-280.webp?v=1 280w, assets/img/pessoas-11-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Arquiteto com o Pro Creator no notebook e no celular" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-12-480.webp?v=1" srcset="assets/img/pessoas-12-280.webp?v=1 280w, assets/img/pessoas-12-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional mostrando o Pro Creator no celular, com o notebook ao fundo" width="480" height="640" loading="lazy" decoding="async"></li>
         </ul>
         <ul aria-hidden="true">
           <li><img src="assets/img/pessoas-01-480.webp?v=1" srcset="assets/img/pessoas-01-280.webp?v=1 280w, assets/img/pessoas-01-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-02-480.webp?v=1" srcset="assets/img/pessoas-02-280.webp?v=1 280w, assets/img/pessoas-02-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-03-480.webp?v=1" srcset="assets/img/pessoas-03-280.webp?v=1 280w, assets/img/pessoas-03-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-04-480.webp?v=1" srcset="assets/img/pessoas-04-280.webp?v=1 280w, assets/img/pessoas-04-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-05-480.webp?v=1" srcset="assets/img/pessoas-05-280.webp?v=1 280w, assets/img/pessoas-05-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-06-480.webp?v=1" srcset="assets/img/pessoas-06-280.webp?v=1 280w, assets/img/pessoas-06-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-07-480.webp?v=1" srcset="assets/img/pessoas-07-280.webp?v=1 280w, assets/img/pessoas-07-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-08-480.webp?v=1" srcset="assets/img/pessoas-08-280.webp?v=1 280w, assets/img/pessoas-08-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-09-480.webp?v=1" srcset="assets/img/pessoas-09-280.webp?v=1 280w, assets/img/pessoas-09-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-10-480.webp?v=1" srcset="assets/img/pessoas-10-280.webp?v=1 280w, assets/img/pessoas-10-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
-          <li><img src="assets/img/pessoas-11-480.webp?v=1" srcset="assets/img/pessoas-11-280.webp?v=1 280w, assets/img/pessoas-11-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
           <li><img src="assets/img/pessoas-12-480.webp?v=1" srcset="assets/img/pessoas-12-280.webp?v=1 280w, assets/img/pessoas-12-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
         </ul>
       </div>
@@ -397,20 +399,20 @@ fbq('init','912571467763616');fbq('track','PageView');
         <span class="eyebrow">Quem já adquiriu, recomenda</span>
         <h2 class="h2">Empresas que escolheram trabalhar <strong>de forma mais profissional.</strong></h2>
       </div>
-      <p class="t-score"><span class="t-stars" aria-hidden="true">★★★★★</span> <b>4,8 de 5</b> em 22 avaliações feitas dentro do app</p>
+      <p class="t-score"><span class="t-stars" aria-hidden="true">★★★★★</span> <b>4,8 de 5</b> em 21 avaliações feitas dentro do app</p>
       <div class="t-grid t-grid-real">
         <figure class="t-card t-feature">
           <span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span>
           <blockquote data-slot="texto">Excelente ferramenta para melhorar nossos processos de vendas, estão de Parabéns!</blockquote>
-          <figcaption><img class="t-avatar" src="assets/img/clientes/integriseg.webp" alt="Gildesio Araújo Silva" width="120" height="120" loading="lazy" decoding="async"><span class="t-who"><strong data-slot="nome">Gildesio Araújo Silva</strong><span data-slot="empresa">Avaliação feita dentro do app</span></span></figcaption>
+          <figcaption><img class="t-avatar" src="assets/img/clientes/integriseg.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-who"><strong data-slot="nome">Gildesio Araújo Silva</strong><span data-slot="empresa">Avaliação feita dentro do app</span></span></figcaption>
         </figure>
         <div class="t-card t-ratings">
           <span class="t-num">Avaliações 5 de 5 no app</span>
           <ul>
-            <li class="t-rate"><img src="assets/img/clientes/keep-safe.webp" alt="Keep Safe" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Keep Safe</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
-            <li class="t-rate"><img src="assets/img/clientes/pinheiro.webp" alt="Antonio Pinheiro Soares Filho" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Antonio Pinheiro Soares Filho</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
-            <li class="t-rate"><img src="assets/img/clientes/publiee.webp" alt="Publiee Comunicação e Marketing" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Publiee Comunicação e Marketing</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
-            <li class="t-rate"><img src="assets/img/clientes/edgard-a.webp" alt="Edgard Almeida" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Edgard Almeida</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+            <li class="t-rate"><img src="assets/img/clientes/keep-safe.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Keep Safe</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+            <li class="t-rate"><img src="assets/img/clientes/pinheiro.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Antonio Pinheiro Soares Filho</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+            <li class="t-rate"><img src="assets/img/clientes/publiee.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Publiee Comunicação e Marketing</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+            <li class="t-rate"><img src="assets/img/clientes/edgard-a.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Edgard Almeida</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
           </ul>
         </div>
       </div>
@@ -514,7 +516,7 @@ fbq('init','912571467763616');fbq('track','PageView');
             <li><svg class="icon"><use href="#i-check"/></svg>Ordens de serviço, recibos e financeiro</li>
           </ul>
           <div class="plan-limits">
-            <span class="plan-limits-title">Todo mês, renovando sozinho</span>
+            <span class="plan-limits-title">Suas cotas voltam todo mês, sem pagar nada a mais.</span>
             <div class="limit-grid limit-grid-5">
               <div><b>1.000</b><span>clientes para cadastrar</span></div>
               <div><b>100</b><span>propostas por mês</span></div>
@@ -580,6 +582,7 @@ fbq('init','912571467763616');fbq('track','PageView');
         <a class="btn btn-primary" data-plan="vitalicio" data-value="67.90" data-pc-cta="final" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer">Mandar minha 1ª proposta hoje <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
       </div>
       <p class="microcopy" data-reveal><span>R$ 67,90 uma vez</span> • <span>Acesso na hora</span> • <span>Garantia de 7 dias</span></p>
+      <p class="final-pay" data-reveal>Pague no Pix ou no cartão, à vista.</p>
     </div>
   </section>
 </main>
@@ -612,7 +615,7 @@ fbq('init','912571467763616');fbq('track','PageView');
   <a class="btn btn-primary" data-plan="vitalicio" data-value="67.90" data-pc-cta="sticky" tabindex="-1" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer"><b>R$ 67,90</b><span>Garantir minha Licença Vitalícia</span></a>
 </div>
 <script>(function(){var l=document.getElementById("pc-loader");if(l)l.classList.add("done")})();</script>
-<script src="assets/js/main.js?v=20261229b" defer></script>
+<script src="assets/js/main.js?v=20270102a" defer></script>
 <script src="assets/js/cookies.js?v=20261217a" defer></script>
 <div class="bottom-fade" aria-hidden="true"></div>
 <script>

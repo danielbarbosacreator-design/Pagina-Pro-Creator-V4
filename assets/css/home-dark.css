@@ -945,3 +945,33 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .final .container{max-width:var(--container)}
 }
 @media (min-width:768px){.np-offer{padding-bottom:40px}}
+/* 02/01 — Galeria com 6 fotos (só as que mostram o sistema), minutagem do vídeo e forma de pagamento no fim */
+.np-people-rail{animation-duration:30s}
+@media (max-width:767px){.np-people-rail{animation-duration:22s}}
+@media (min-width:1025px){
+  .np-people-rail{animation:none;width:auto;justify-content:center}
+  .np-people-track{-webkit-mask-image:none;mask-image:none}
+  .np-people-rail ul[aria-hidden]{display:none}
+}
+.np-people-note{font-size:11px;opacity:.8}
+.vsl-chapters{margin:18px auto 0;max-width:760px;text-align:center}
+.vsl-chapters-t{margin:0 0 10px;font-size:13px;color:var(--pc-fg2)}
+.vsl-chapters ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}
+.vsl-chapters button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:6px 12px;border:1px solid var(--pc-line);border-radius:999px;background:var(--pc-card);color:var(--pc-fg);font:inherit;font-size:13px;line-height:1.2;cursor:pointer;transition:border-color .2s,background .2s}
+.vsl-chapters button b{color:#4ea3ff;font-weight:600;font-variant-numeric:tabular-nums}
+.vsl-chapters button:hover,.vsl-chapters button:focus-visible{border-color:rgba(78,163,255,.6)}
+.vsl-chapters button[aria-current]{background:rgba(22,136,255,.16);border-color:rgba(78,163,255,.75)}
+@media (max-width:767px){
+  .vsl-chapters{margin-top:14px}
+  .vsl-chapters-t{font-size:12.5px;margin-bottom:8px}
+  .vsl-chapters ul{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:0 2px 4px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+  .vsl-chapters ul::-webkit-scrollbar{display:none}
+  .vsl-chapters li{flex:none}
+  .vsl-chapters button{font-size:12.5px;min-height:34px;padding:6px 11px}
+}
+.final-pay{margin:8px 0 0;font-size:13px;color:var(--pc-fg2)}
+@media (max-width:767px){.final-pay{font-size:12px;margin-top:6px}}
+.hv2-video-sec .vsl-chapters{order:3;width:100%;min-width:0}
+@media (max-width:767px){.hv2-video-sec .hero-visual.hero-visual-video{margin-bottom:0}}
+@media (min-width:1025px){.hv2-video-sec .vsl-chapters{max-width:1200px}}
+.final .microcopy{margin-bottom:0}
