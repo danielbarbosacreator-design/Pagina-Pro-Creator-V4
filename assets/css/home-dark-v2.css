@@ -976,3 +976,39 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
 @media (max-width:767px){.hv2-video-sec .hero-visual.hero-visual-video{margin-bottom:0}}
 @media (min-width:1025px){.hv2-video-sec .vsl-chapters{max-width:1200px}}
 .final .microcopy{margin-bottom:0}
+
+/* 02/01 tarde: vídeo do celular no topo da /v2. Só o celular: o fundo do vídeo é #080F1F, igual ao --pc-bg,
+   então a caixa não tem moldura, borda nem sombra. Altura pela tela, para o botão caber logo abaixo. */
+.hv2-cel-sec .hero-visual-video.hv2-cel{width:auto;max-width:100%;margin:0;padding:0}
+.hv2-cel-sec .hero-video{aspect-ratio:720/1472;height:min(66vh,640px);height:min(66svh,640px);width:auto;max-width:100%;border:0;border-radius:0;box-shadow:none;background:var(--pc-bg);overflow:visible}
+.hv2-cel-sec .hero-video video{object-fit:contain;background:var(--pc-bg)}
+.hv2-cel-sec .vsl-bar{left:20%;right:20%;bottom:-10px;height:3px;border-radius:3px;overflow:hidden;opacity:0;transition:opacity .3s}
+.hv2-cel-sec .hero-video.is-sound .vsl-bar{opacity:1}
+.hv2-cel-cta{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:24px}
+.hv2-cel-note{margin:0;font-size:13px;color:var(--pc-fg2)}
+@media (max-width:767px){
+  .hv2-cel-sec{padding:28px 0 32px}
+  .hv2-cel-sec .hero-video{height:min(60vh,520px);height:min(60svh,520px)}
+  .hv2-cel-cta{margin-top:18px}
+  .hv2-cel-note{font-size:12px}
+}
+/* Vídeo completo (4 min), agora depois de "Como funciona" */
+.vsl-full .container{display:flex;flex-direction:column;align-items:center}
+.vsl-full-t{font-size:1rem;font-weight:600;color:#fff;margin:0 0 14px;text-align:center}
+.vsl-full-t span{color:var(--pc-fg2);font-weight:400}
+.vsl-full-box{width:100%;max-width:560px;border-radius:18px;overflow:hidden;border:1px solid var(--pc-line);background:#fff;box-shadow:0 40px 80px -36px rgba(0,0,0,.9)}
+.vsl-full-box video{display:block;width:100%;height:auto;aspect-ratio:1280/1372;object-fit:contain;background:#fff}
+.vsl-full .vsl-chapters{width:100%;min-width:0}
+@media (min-width:1025px){.vsl-full .vsl-chapters{max-width:1200px}}
+/* No celular a caixa do vídeo vem com order:2 (style.css): o botão precisa vir depois dele. */
+.hv2-cel-sec .hv2-cel-cta{order:3}
+/* "Seu vídeo já começou / Clique para ouvir" menor, para não cobrir a tela do celular do vídeo */
+.hv2-cel-sec .vsl-cta{justify-content:flex-end;padding-bottom:24%}
+.hv2-cel-sec .vsl-smart{padding:8px 14px 7px;gap:3px;border-radius:10px}
+.hv2-cel-sec .vsl-smart-t,.hv2-cel-sec .vsl-smart-b{font-size:12.5px}
+.hv2-cel-sec .vsl-smart-i{width:26px;height:26px}
+@media (max-width:767px){.hv2-cel-sec .hero-video .vsl-cta{top:0;bottom:0;left:0;right:0;transform:none}}
+/* Quando o vídeo termina (seta "Toque no botão abaixo"), o botão pulsa de leve 2 vezes */
+@keyframes pcCtaPulse{0%{transform:scale(1);box-shadow:0 0 0 0 rgba(22,136,255,.6)}45%{transform:scale(1.045)}100%{transform:scale(1);box-shadow:0 0 0 16px rgba(22,136,255,0)}}
+.hv2-cel-cta .btn.is-pulse{animation:pcCtaPulse 1.1s ease-out 2}
+@media (prefers-reduced-motion:reduce){.hv2-cel-cta .btn.is-pulse{animation:none}}

@@ -90,9 +90,13 @@
   var buf = vsl.querySelector('[data-vsl-buffer]');
   var withSound = false, sent = {}, raf = 0;
 
+  /* Qual vídeo está no topo (02/01: "celular" na /v2). Vai junto em todo evento vsl_* do pixel,
+     para não misturar com o vídeo de 4 min da home, que usa os mesmos nomes de evento. */
+  var VID = vsl.getAttribute('data-vsl-id') || 'vsl';
   function px(name, extra) {
     if (sent[name]) return; sent[name] = true;
-    try { if (window.fbq) window.fbq('trackCustom', name, extra || {}); } catch (e) {}
+    extra = extra || {}; extra.video = VID;
+    try { if (window.fbq) window.fbq('trackCustom', name, extra); } catch (e) {}
   }
   function frac() { return video.duration ? Math.min(1, video.currentTime / video.duration) : 0; }
   function paint() {
@@ -129,6 +133,9 @@
     /* Sem loop: fica parado na última tela (oferta + seta para o botão), sem nada por cima. */
     playIc.hidden = true; cta.hidden = true; vsl.classList.add('is-ended');
     if (withSound) px('vsl_100', { sound: true });
+    /* /v2 (02/01): o fim do vídeo aponta para o botão logo abaixo; ele pulsa de leve 2 vezes. */
+    var endBtn = document.querySelector('[data-vsl-end-cta]');
+    if (endBtn) { endBtn.classList.remove('is-pulse'); void endBtn.offsetWidth; endBtn.classList.add('is-pulse'); }
   });
 
   function setSoundIcon() {
@@ -145,7 +152,7 @@
 
   /* Retomar de onde parou: guarda o segundo assistido COM SOM (localStorage, só neste navegador).
      Na volta, se parou entre 15s e 95% do vídeo, mostra "Continuar assistindo? / Assistir do início?". */
-  var KEY = 'pc_vsl_pos_v2', resume = vsl.querySelector('[data-vsl-resume]'), startAt = 0, lastSave = 0;
+  var KEY = VID === 'vsl' ? 'pc_vsl_pos_v2' : 'pc_vsl_pos_' + VID, resume = vsl.querySelector('[data-vsl-resume]'), startAt = 0, lastSave = 0;
   function store(v) { try { if (v == null) localStorage.removeItem(KEY); else localStorage.setItem(KEY, String(v)); } catch (e) {} }
   var saved = 0; try { saved = parseFloat(localStorage.getItem(KEY)) || 0; } catch (e) {}
   if (resume && saved >= 15) {
@@ -194,27 +201,6 @@
     }
   });
 
-  /* Minutagem embaixo do vídeo (02/01): tocar num trecho pula para aquele segundo, já com som.
-     O trecho que está passando fica marcado. Pixel: vsl_chapter com o segundo escolhido. */
-  var seeks = document.querySelectorAll('[data-vsl-seek]');
-  function seekTo(t) {
-    if (video.readyState >= 1) video.currentTime = t;
-    else video.addEventListener('loadedmetadata', function () { video.currentTime = t; }, { once: true });
-  }
-  seeks.forEach(function (b) {
-    b.addEventListener('click', function () {
-      var t = parseFloat(b.getAttribute('data-vsl-seek')) || 0;
-      try { if (window.fbq) window.fbq('trackCustom', 'vsl_chapter', { at: t }); } catch (e) {}
-      if (!withSound) { startAt = t; activate(); seekTo(t); }
-      else { vsl.classList.remove('is-ended'); seekTo(t); var q = video.play(); if (q && q.catch) q.catch(function () {}); }
-    });
-  });
-  if (seeks.length) video.addEventListener('timeupdate', function () {
-    if (!withSound) return;
-    var cur = null;
-    seeks.forEach(function (b) { if (parseFloat(b.getAttribute('data-vsl-seek')) <= video.currentTime + 0.5) cur = b; });
-    seeks.forEach(function (b) { if (b === cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
-  });
 })();
 
 /* Botão de compra fixo no celular: aparece depois que o botão do topo sai da tela e some
@@ -240,7 +226,7 @@
     es.forEach(function (e) { if (e.isIntersecting) blockers.add(e.target); else blockers.delete(e.target); });
     sync();
   }, { rootMargin: '0px 0px -10% 0px' });
-  ['#planos', '#comecar', '.footer'].forEach(function (sel) { var el = document.querySelector(sel); if (el) bo.observe(el); });
+  ['#planos', '#comecar', '.footer', '.hv2-cel-cta'].forEach(function (sel) { var el = document.querySelector(sel); if (el) bo.observe(el); });
 })();
 
 /* Faixas que andam sozinhas (pessoas usando e exemplos de documentos): as imagens andam de lado, então carregam todas quando a seção chega perto (sem isso, as que estão fora da faixa ficariam em branco). */
@@ -254,3 +240,31 @@
 })();
 
 /* As UTMs do anúncio vão para o link da Greenn pelo cookies.js (bloco "Origem da visita"), que roda em todas as páginas. */
+
+/* Vídeo completo (4 min), depois de "Como funciona" (02/01): player nativo; a minutagem pula para o trecho
+   e marca o trecho que está passando. Pixel: vsl4_play (1ª vez que toca) e vsl4_chapter (segundo escolhido). */
+(function () {
+  var v = document.querySelector('[data-full-video]');
+  if (!v) return;
+  var played = false;
+  function px(name, extra) { try { if (window.fbq) window.fbq('trackCustom', name, extra || {}); } catch (e) {} }
+  v.addEventListener('play', function () { if (!played) { played = true; px('vsl4_play', { video: '4min' }); } });
+  function seekTo(t) {
+    if (v.readyState >= 1) v.currentTime = t;
+    else v.addEventListener('loadedmetadata', function () { v.currentTime = t; }, { once: true });
+  }
+  var bs = document.querySelectorAll('[data-full-seek]');
+  bs.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var t = parseFloat(b.getAttribute('data-full-seek')) || 0;
+      px('vsl4_chapter', { video: '4min', at: t });
+      seekTo(t);
+      var q = v.play(); if (q && q.catch) q.catch(function () {});
+    });
+  });
+  if (bs.length) v.addEventListener('timeupdate', function () {
+    var cur = null;
+    bs.forEach(function (b) { if (parseFloat(b.getAttribute('data-full-seek')) <= v.currentTime + 0.5) cur = b; });
+    bs.forEach(function (b) { if (b === cur) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
+  });
+})();
