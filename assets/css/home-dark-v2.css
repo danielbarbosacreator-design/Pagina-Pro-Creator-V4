@@ -1021,3 +1021,12 @@ body{background:var(--pc-bg);color:var(--pc-fg2)}
   .hv2-cel-sec .hero-video{--celh:min(60vh,520px)}
   @supports (height:1svh){.hv2-cel-sec .hero-video{--celh:min(60svh,520px)}}
 }
+/* 02/01 16h12: Daniel pediu o celular maior. No celular a largura vai a ~76% da tela (até 340 px), limitada
+   para o aparelho inteiro caber em 88% da altura visível. Computador: até 76% da altura (máx. 740 px). */
+.hv2-cel-sec .hero-video{--celh:min(76vh,740px)}
+@supports (height:1svh){.hv2-cel-sec .hero-video{--celh:min(76svh,740px)}}
+@media (max-width:767px){
+  .hv2-cel-sec .hero-video{--celw:min(76vw,calc(88vh * 720 / 1472),340px);width:var(--celw);height:calc(var(--celw) * 1472 / 720)}
+  @supports (height:1svh){.hv2-cel-sec .hero-video{--celw:min(76vw,calc(88svh * 720 / 1472),340px)}}
+  .hv2-cel-sec{padding:20px 0 28px}
+}
