@@ -1,95 +1,56 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>Pro Creator | Gestão comercial em um só lugar (versão 2)</title>
-<meta name="theme-color" content="#0090ff"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Organize clientes, crie propostas, acompanhe aprovações e formalize contratos com assinatura digital.">
-<link rel="icon" href="/favicon.png" type="image/png">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<title>Pro Creator | Licença Vitalícia: o sistema comercial da sua empresa</title>
+<meta name="description" content="O sistema comercial da sua empresa, com a sua marca. Clientes, propostas, contratos com assinatura digital, ordens de serviço e recibos. Licença Vitalícia por R$ 67,90 em pagamento único.">
+<meta name="google-site-verification" content="EQTBJFn6P7M4_oUG155E9_s67G8eYXeV-26ndWRN-9Y">
+<meta property="og:url" content="https://procreator.com.br/v2/">
+<meta property="og:site_name" content="Pro Creator">
+<meta name="theme-color" content="#080F1F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Pro Creator | O sistema comercial da sua empresa. Com a sua marca.">
+<meta property="og:description" content="Pague uma única vez. Use todos os dias. Licença Vitalícia por R$ 67,90, pagamento único.">
+<meta property="og:image" content="https://procreator.com.br/assets/img/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pro Creator: sua gestão comercial em um só lugar. Da proposta ao contrato assinado.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pro Creator | O sistema comercial da sua empresa. Com a sua marca.">
+<meta name="twitter:description" content="Pague uma única vez. Use todos os dias. Licença Vitalícia por R$ 67,90, pagamento único.">
+<meta name="twitter:image" content="https://procreator.com.br/assets/img/og-home.jpg">
+<link rel="icon" type="image/png" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" as="image" href="/assets/img/vsl-hero.webp?v=2" fetchpriority="high">
+<!-- Albert Sans servida pelo próprio site (antes: Google Fonts, que bloqueava a renderização) -->
 <style>
-:root{--navy:#0090ff;--navy2:#0a6fe0;--blue:#1e6cf4;--sky:#8fbaff;--soft:#eef4ff;--ink:#0f1b33;--muted:#5a6a86;--line:#dde6f5;--gold:#0b1f4d}
-*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
-body{font-family:'DM Sans',system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
-h1,h2,h3{font-family:Manrope,'DM Sans',sans-serif;letter-spacing:-.03em;line-height:1.12}
-img{max-width:100%;height:auto;display:block}a{color:inherit}
-.wrap{width:min(1180px,100% - 32px);margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 24px;font-weight:700;text-decoration:none;font-size:15px;border:2px solid transparent;cursor:pointer}
-.btn-y{background:var(--gold);color:#fff}.btn-y:hover{filter:brightness(1.25)}
-.btn-o{border-color:#fff;color:#fff}.btn-b{background:var(--blue);color:#fff}.btn-ob{border-color:var(--blue);color:var(--blue)}
-/* topo */
-.strip{background:#0077d9;color:#fff;font-size:13px;text-align:center;padding:8px 16px}
-.strip a{color:#fff;font-weight:700}
-header.top{background:var(--navy);position:sticky;top:0;z-index:50}
-.bar{display:flex;align-items:center;gap:24px;height:68px}
-.bar .logo img,footer img{filter:brightness(0) invert(1)}
-.bar .logo img{height:26px;width:auto}
-nav.main{display:flex;gap:4px;margin-left:12px}
-nav.main>a,nav.main>.dd>button{background:none;border:0;color:#fff;font:600 15px 'DM Sans',sans-serif;padding:10px 12px;border-radius:8px;cursor:pointer;text-decoration:none}
-nav.main>a:hover,nav.main>.dd>button:hover{background:rgba(255,255,255,.1)}
-.dd{position:relative}
-.mega{display:none;position:absolute;left:0;top:100%;width:min(640px,92vw);background:#fff;color:var(--ink);border-radius:16px;box-shadow:0 24px 60px rgba(5,15,45,.3);padding:18px;grid-template-columns:1fr 1fr;gap:4px}
-.dd:hover .mega,.dd:focus-within .mega{display:grid}
-.mega a{display:block;text-decoration:none;padding:12px 14px;border-radius:10px}.mega a:hover{background:var(--soft)}
-.mega b{display:block;font-family:Manrope,sans-serif;font-size:15px}.mega span{font-size:13px;color:var(--muted)}
-.bar .cta{margin-left:auto;display:flex;gap:10px}
-.burger{display:none;margin-left:auto;background:none;border:0;color:#fff;font-size:28px}
-/* hero */
-.hero{background:radial-gradient(1000px 520px at 85% 0,#3aa8ff 0,transparent 62%),linear-gradient(160deg,#0090ff,#0a6fe0);color:#fff;padding:64px 0 80px}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.hero h1{font-size:clamp(34px,5vw,56px)}.hero h1 em{font-style:normal;color:var(--gold)}
-.hero .sub{font-size:19px;margin-top:18px;color:#fff}
-.hero p{margin-top:14px;color:rgba(255,255,255,.92);max-width:560px}
-.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.hero small{display:block;margin-top:14px;color:rgba(255,255,255,.9)}
-.hero .shot img{width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.4))}
-/* seções */
-section{padding:76px 0}.tag{display:inline-block;font:700 12px Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
-.head{max-width:760px;margin-bottom:40px}.head.c{text-align:center;margin-inline:auto}
-h2{font-size:clamp(28px,3.6vw,42px)}.head p{color:var(--muted);margin-top:14px;font-size:17px}
-h2 b{color:var(--blue)}
-.alt{background:var(--soft)}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-bottom:64px}.row:last-child{margin:0}
-.row.rev .txt{order:2}
-.row h3{font-size:clamp(24px,3vw,34px)}.row p{color:var(--muted);margin:14px 0}
-.row ul{list-style:none;padding:0;margin:0 0 22px}.row li{padding-left:26px;position:relative;margin:8px 0}
-.row li:before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:800}
-.row .pic{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:0 18px 50px rgba(30,64,128,.1)}
-.row .pic img{max-height:460px;width:100%;object-fit:contain}
-.grid{display:grid;gap:16px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
-.card h3{font-size:19px}.card p{color:var(--muted);margin-top:8px;font-size:15px}
-.num{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--soft);color:var(--blue);font:800 15px Manrope,sans-serif;margin-bottom:14px}
-.dark{background:var(--navy);color:#fff}.dark h2 b{color:var(--gold)}.dark .head p{color:rgba(255,255,255,.92)}
-.integ{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.integ .card{display:flex;gap:18px;align-items:center}.integ img{height:30px;width:auto;flex:none}
-.soon{font-size:12px;font-weight:700;background:var(--gold);color:#fff;border-radius:99px;padding:3px 10px;margin-left:8px}
-.tst{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
-.tst img{flex:none;width:min(340px,80vw);scroll-snap-align:start;border-radius:16px;background:#fff}
-/* planos */
-.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
-.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;position:relative}
-.plan.rec{border:2px solid var(--blue);box-shadow:0 20px 50px rgba(30,108,244,.18)}
-.badge{position:absolute;top:-13px;left:24px;background:var(--blue);color:#fff;font:700 12px Manrope,sans-serif;border-radius:99px;padding:5px 12px}
-.plan h3{font-size:24px}.plan .for{color:var(--muted);font-size:14px;margin:8px 0 16px;min-height:66px}
-.old{color:#8a97b0;text-decoration:line-through;font-size:14px}.price{font:800 38px Manrope,sans-serif}.price small{font:500 15px 'DM Sans';color:var(--muted)}
-.plan ul{list-style:none;padding:0;margin:18px 0 22px;font-size:14.5px;flex:1}.plan li{padding-left:24px;position:relative;margin:7px 0}.plan li:before{content:"✓";position:absolute;left:0;color:var(--blue);font-weight:800}
-.plan .btn{justify-content:center}
-.note{font-size:13px;color:var(--muted);text-align:center;margin-top:20px}
-/* faq */
-details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin-bottom:10px}
-summary{font:700 17px Manrope,sans-serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
-summary:after{content:"+";color:var(--blue);font-size:22px;line-height:1}details[open] summary:after{content:"–"}
-details p{color:var(--muted);margin-top:10px}
-.banner{background:linear-gradient(120deg,#0090ff,#0a6fe0);color:#fff;border-radius:28px;padding:56px;display:grid;gap:14px;justify-items:start}
-.banner h2{max-width:720px}.banner p{color:rgba(255,255,255,.92);max-width:640px}
-footer{background:#0a5fb8;color:rgba(255,255,255,.88);padding:48px 0 28px;font-size:14px}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}footer h4{color:#fff;margin-bottom:10px;font-family:Manrope,sans-serif}
-footer a{display:block;text-decoration:none;margin:6px 0}footer a:hover{color:#fff}footer img{height:26px;width:auto;margin-bottom:12px}
-footer .legal{border-top:1px solid rgba(255,255,255,.12);margin-top:28px;padding-top:18px}
-@media(max-width:900px){nav.main,.bar .cta{display:none}.burger{display:block}
-body.open nav.main{display:flex;flex-direction:column;position:absolute;top:68px;left:0;right:0;background:var(--navy);padding:12px 16px 20px;margin:0}
-body.open .mega{display:grid;position:static;grid-template-columns:1fr;width:100%;box-shadow:none;margin-top:6px}
-.hero .wrap,.row,.integ{grid-template-columns:1fr}.row.rev .txt{order:0}.g3,.g4,.plans{grid-template-columns:1fr}
-footer .cols{grid-template-columns:1fr 1fr}.banner{padding:34px 24px}section{padding:56px 0}}
-</style><!-- Meta Pixel (Pro Creator) -->
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/albert-sans-300-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/albert-sans-300-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/albert-sans-400-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/albert-sans-400-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/albert-sans-500-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/albert-sans-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/albert-sans-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/albert-sans-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/albert-sans-700-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Albert Sans';font-style:normal;font-weight:700;font-display:swap;src:url(/assets/fonts/albert-sans-700-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
+<link rel="stylesheet" href="/assets/css/style.css?v=20261218b">
+<link rel="stylesheet" href="/assets/css/home-dark-v2.css?v=20270102a">
+<style>
+#pc-loader{position:fixed;inset:0;z-index:10000;background:#fff;display:flex;align-items:center;justify-content:center;transition:opacity .35s ease,visibility .35s}
+#pc-loader.done{opacity:0;visibility:hidden}
+#pc-loader img{width:44px;height:auto;animation:pcspin .9s linear infinite}
+@keyframes pcspin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#pc-loader img{animation:none}}
+</style>
+<noscript><style>#pc-loader{display:none}</style></noscript>
+<script>document.documentElement.classList.add('js')</script>
+
+<!-- Meta Pixel (Pro Creator) -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
 fbq('init','912571467763616');fbq('track','PageView');
@@ -99,143 +60,564 @@ fbq('init','912571467763616');fbq('track','PageView');
 <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
         c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        function go(){t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);}
+        if(l.readyState==="complete")go();else c.addEventListener("load",function(){setTimeout(go,1500)});
     })(window, document, "clarity", "script", "ymf9uyrxub");
 </script>
 <!-- Pro Creator Analytics -->
 <script src="https://procreator.app.br/pc-track.js" data-site="pcs_486d0abb95674caa" data-key="phc_qgMZm2yoKrikoGFcP8EuNFkKKvJFtFn4U3MuxDCo4K94" data-region="us" defer></script>
-</head><body>
-<div class="strip">7 dias de garantia em todos os planos · <a href="#planos">Ver planos</a></div>
-<header class="top"><div class="wrap bar">
-  <a class="logo" href="#topo" aria-label="Pro Creator"><img src="../assets/img/logo-procreator.png" alt="Pro Creator" width="766" height="116"></a>
-  <nav class="main" aria-label="Principal">
-    <div class="dd"><button type="button" aria-haspopup="true">Soluções ▾</button>
-      <div class="mega">
-        <a href="#solucoes"><b>Gestão de clientes</b><span>Histórico comercial em um só lugar</span></a>
-        <a href="#solucoes"><b>Propostas comerciais</b><span>Com a identidade da sua empresa</span></a>
-        <a href="#solucoes"><b>Acompanhamento</b><span>Visualizações e aprovação online</span></a>
-        <a href="#solucoes"><b>Contratos e assinatura</b><span>Assinatura digital com Autentique</span></a>
-        <a href="#solucoes"><b>Ordens de serviço</b><span>Execução dos serviços organizada</span></a>
-        <a href="#solucoes"><b>Inteligência artificial</b><span>Apoio na criação de textos</span></a>
-      </div></div>
-    <a href="#para-quem">Para quem é</a><a href="#como-funciona">Como funciona</a><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a>
-  </nav>
-  <div class="cta"><a class="btn btn-o" href="#solucoes">Conhecer as soluções</a><a class="btn btn-y" href="#planos">Quero meu acesso</a></div>
-  <button class="burger" type="button" aria-label="Abrir menu" onclick="document.body.classList.toggle('open')">☰</button>
-</div></header>
-<main id="topo">
-<section class="hero"><div class="wrap">
-  <div>
-    <h1>Sua gestão comercial <em>em um só lugar.</em></h1>
-    <p class="sub"><b>Da proposta ao contrato assinado.</b></p>
-    <p>Organize seus clientes, crie propostas profissionais, acompanhe aprovações e formalize contratos com assinatura digital. Tudo em uma plataforma inteligente, desenvolvida para simplificar a rotina comercial da sua empresa.</p>
-    <div class="acts"><a class="btn btn-y" href="#planos">Quero meu acesso</a><a class="btn btn-o" href="#solucoes">Conhecer as soluções</a></div>
-    <small>7 dias de garantia. Acesso imediato.</small>
+<!-- Proteção anti-cópia (módulo isolado; desligar em /assets/protection/protection.js) -->
+<link rel="stylesheet" href="/assets/protection/protection.css?v=1">
+<script src="/assets/protection/protection.js?v=2" defer></script>
+<!-- PCR-ORIGINAL-2026 -->
+</head>
+<body>
+<div id="pc-loader" aria-hidden="true"><img src="/assets/img/simbolo.svg" alt="" width="44" height="48"></div>
+<script>(function(){var l=document.getElementById("pc-loader");function h(){if(l)l.classList.add("done")}if(document.readyState!=="loading")h();else document.addEventListener("DOMContentLoaded",h);setTimeout(h,1200)})();</script>
+
+<!-- Ícones -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+  <symbol id="i-file-sign" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h5"/><path d="M14 2v6h6M20 8v2.5"/><path d="M18.4 13.6a2 2 0 1 1 2.8 2.8L16 21.6l-3.6.9.9-3.6z"/></symbol>
+  <symbol id="i-file-down" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 12v6M9 15l3 3 3-3"/></symbol>
+  <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M21 5h-4M5 17v4M7 19H3"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+  <symbol id="i-pen-tool" viewBox="0 0 24 24"><path d="m12 19 7-7 3 3-7 7z"/><path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18z"/><path d="m2 2 7.6 7.6"/><circle cx="11" cy="11" r="2"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 22h4"/><path d="M15.1 14c.2-1 .7-1.7 1.4-2.5A4.6 4.6 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.4 2.5"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></symbol>
+  <symbol id="i-layout" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+  <symbol id="i-signature" viewBox="0 0 24 24"><path d="M3 16c2.5-2.5 3.5-8 5.5-8S9.5 15 11.5 15s2-3 4-3 2 2 5.5 2"/><path d="M3 20h18"/></symbol>
+  <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3.5 2"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M10 11H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v6c0 3-1.5 4.5-4 5M20 11h-4a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v6c0 3-1.5 4.5-4 5"/></symbol>
+</svg>
+
+<header class="header" id="topo">
+  <div class="container">
+    <a class="brand" href="#inicio" aria-label="Pro Creator, início"><img src="/assets/img/logo-procreator-fundo-escuro.svg" alt="Pro Creator" width="178" height="27"></a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#inicio" class="is-active">Home</a>
+      <a href="#solucoes">Recursos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#planos">Licença Vitalícia</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="header-cta">
+      <a class="btn btn-primary btn-sm" href="#plano-vitalicio">Garantir licença</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+    </div>
   </div>
-  <div class="shot"><img src="../assets/img/hero-tablet.webp" alt="Painel do Pro Creator em um tablet, com propostas, clientes e contratos" width="833" height="606"></div>
-</div></section>
+</header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menu mobile">
+  <a href="#inicio">Home</a>
+  <a href="#solucoes">Recursos</a>
+  <a href="#como-funciona">Como funciona</a>
+  <a href="#planos">Licença Vitalícia</a>
+  <a href="#duvidas">Dúvidas</a>
+  <a class="btn btn-primary" href="#plano-vitalicio">Garantir minha licença <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+</nav>
 
-<section><div class="wrap"><div class="head c"><span class="tag">Apresentação</span>
-  <h2>Mais organização para sua empresa. <b>Menos complicação para sua rotina.</b></h2>
-  <p>Sua gestão comercial não precisa depender de planilhas, documentos espalhados e conversas difíceis de acompanhar. Com o Pro Creator, sua empresa centraliza as principais etapas do processo comercial em um único ambiente, com mais organização e visibilidade sobre cada negociação.</p>
-  <p><b>Menos tarefas manuais. Mais tempo para o seu negócio.</b></p></div></div></section>
+<main>
 
-<section class="alt" id="solucoes"><div class="wrap">
-  <div class="head"><span class="tag">Soluções</span><h2>Soluções que acompanham <b>cada etapa do seu comercial.</b></h2>
-  <p>Do primeiro contato à formalização do contrato, ferramentas integradas para sua empresa trabalhar com mais organização, agilidade e profissionalismo.</p></div>
-  <div class="row"><div class="txt"><span class="tag">Propostas comerciais</span><h3>Propostas com a identidade da sua empresa</h3>
-    <p>Crie propostas personalizadas, apresente produtos e serviços e compartilhe tudo por um link profissional.</p>
-    <ul><li>Link, WhatsApp ou PDF</li><li>Produtos, serviços e valores</li><li>Aprovação online pelo cliente</li></ul><a class="btn btn-b" href="#planos">Quero meu acesso</a></div>
-    <div class="pic"><img src="../assets/img/documentos.png" alt="Exemplos de proposta, contrato e ordem de serviço do Pro Creator" loading="lazy"></div></div>
-  <div class="row rev"><div class="txt"><span class="tag">Acompanhamento de propostas</span><h3>Saiba quando sua proposta foi visualizada</h3>
-    <p>Acompanhe o andamento e receba aprovações online, sem depender de documentos enviados de um lado para outro.</p>
-    <ul><li>Visualizações e status</li><li>Histórico da negociação</li><li>Da aprovação ao contrato</li></ul><a class="btn btn-ob" href="#como-funciona">Ver como funciona</a></div>
-    <div class="pic"><img src="../assets/img/proposta-digital.png" alt="Proposta digital com botão para aceitar" loading="lazy"></div></div>
-  <div class="grid g4" style="margin-top:20px">
-    <div class="card"><div class="num">01</div><h3>Gestão de clientes e oportunidades</h3><p>Organize informações, acompanhe negociações e mantenha o histórico comercial em um só lugar.</p></div>
-    <div class="card"><div class="num">02</div><h3>Contratos e assinatura digital</h3><p>Envie documentos para assinatura, acompanhe o processo e mantenha seus contratos organizados.</p></div>
-    <div class="card"><div class="num">03</div><h3>Ordens de serviço</h3><p>Organize informações dos serviços e acompanhe sua execução com mais praticidade.</p></div>
-    <div class="card"><div class="num">04</div><h3>Inteligência artificial</h3><p>Recursos de IA para auxiliar na criação de textos comerciais e tornar sua rotina mais ágil.</p></div>
-  </div></div></section>
+  <!-- HERO -->
+  <section class="hero hero-v2" id="inicio" data-pc-section="hero">
+    <div class="container hv2-grid">
+      <div class="hv2-copy">
+        <span class="hero-seal">Para quem vende serviço • Licença Vitalícia</span>
+        <h1 class="h1 hv2-title">Mande orçamentos com a sua logo e <strong>feche mais serviços.</strong></h1>
+        <p class="hv2-sub">Crie propostas com a sua marca, veja quando o cliente abriu e feche com contrato e assinatura digital. Tudo pelo celular.</p>
+        <div class="hv2-buy hero-actions">
+          <p class="hv2-price"><b>R$ 67,90</b><span>uma única vez<br>sem mensalidade</span></p>
+          <a class="btn btn-primary btn-nowrap hv2-btn" data-plan="vitalicio" data-value="67.90" data-pc-cta="hero" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448&amp;pc_pg=v2" target="_blank" rel="noopener noreferrer">Quero meus orçamentos assim <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        </div>
+        <ul class="hv2-trust">
+          <li><svg class="icon"><use href="#i-check"/></svg>Acesso na hora</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Garantia de 7 dias</li>
+          <li><svg class="icon"><use href="#i-check"/></svg>Atendimento no chat do app</li>
+        </ul>
+      </div>
+      <div class="hv2-devices">
+        <img class="hv2-dev-all" src="/assets/img/hero-aparelhos-reais-1000.webp?v=1" srcset="/assets/img/hero-aparelhos-reais-700.webp?v=1 700w, /assets/img/hero-aparelhos-reais-1000.webp?v=1 1000w, /assets/img/hero-aparelhos-reais-1600.webp?v=1 1600w" sizes="(max-width: 767px) 92vw, (max-width: 1024px) 640px, 46vw" alt="Painel do Pro Creator no computador, no tablet e no celular" width="1600" height="1124" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+  </section>
 
-<section id="como-funciona"><div class="wrap"><div class="head c"><span class="tag">Como funciona</span>
-  <h2>Seu processo comercial mais simples, <b>do início ao fim.</b></h2></div>
-  <div class="grid g4">
-    <div class="card"><div class="num">01</div><h3>Organize seus clientes</h3><p>Cadastre seus clientes, centralize informações e mantenha seu histórico comercial organizado.</p></div>
-    <div class="card"><div class="num">02</div><h3>Crie e envie propostas</h3><p>Prepare propostas com sua identidade visual, apresente seus serviços e envie um link para o cliente.</p></div>
-    <div class="card"><div class="num">03</div><h3>Acompanhe e receba a aprovação</h3><p>Visualize o andamento da proposta e permita que o cliente aprove online.</p></div>
-    <div class="card"><div class="num">04</div><h3>Formalize com assinatura digital</h3><p>Prepare ou importe contratos e envie para assinatura digital sem sair da plataforma.</p></div>
-  </div><p class="note" style="font-size:16px"><b>Uma experiência mais profissional para sua empresa e para seus clientes.</b></p></div></section>
+  <!-- VÍDEO (2ª dobra) -->
+  <section class="hv2-video-sec" id="video" data-pc-section="video">
+    <div class="container hv2-video">
+      <p class="hv2-vtitle">Veja o sistema funcionando <span>(4 min)</span></p>
+      <div class="hero-visual hero-visual-video" id="vsl">
+        <div class="hero-video" data-vsl>
+          <video data-vsl-video muted playsinline preload="none" width="1280" height="1372" poster="/assets/img/vsl-hero.webp?v=2" aria-label="Demonstração do Pro Creator">
+            <source src="/assets/video/vsl-hero-720.mp4?v=2" type="video/mp4" media="(max-width: 767px)">
+            <source src="/assets/video/vsl-hero.mp4?v=2" type="video/mp4">
+          </video>
+          <button type="button" data-vsl-unmute class="vsl-cta" aria-label="Seu vídeo já começou. Clique para ouvir">
+            <span class="vsl-smart">
+              <span class="vsl-smart-t">Seu vídeo já começou</span>
+              <svg class="vsl-smart-i" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z" fill="currentColor"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+              <span class="vsl-smart-b">Clique para ouvir</span>
+            </span>
+          </button>
+          <div class="vsl-resume" data-vsl-resume hidden>
+            <p class="vsl-resume-t">Você já começou a assistir esse vídeo</p>
+            <div class="vsl-resume-a">
+              <button type="button" data-vsl-continue><span class="vsl-resume-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>Continuar assistindo?</button>
+              <button type="button" data-vsl-restart><span class="vsl-resume-i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></span>Assistir do início?</button>
+            </div>
+          </div>
+          <span data-vsl-play class="vsl-play" hidden aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#fff"/></svg></span>
+          <button type="button" data-vsl-sound class="vsl-sound" hidden aria-label="Desativar o som"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z" fill="currentColor"/><path data-on d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/><g data-off style="display:none"><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></g></svg></button>
+          <span class="vsl-bar" aria-hidden="true"><span class="vsl-buf" data-vsl-buffer></span><span class="vsl-prog" data-vsl-progress></span></span>
+        </div>
+        <div class="float-card fc-1" aria-hidden="true">
+          <div class="fc-top"><span>Proposta assinada</span><span class="fc-tag"><svg class="icon"><use href="#i-check"/></svg>Aprovada</span></div>
+          <div class="fc-value">R$ 4.850,00</div>
+        </div>
+        <div class="float-card fc-2" aria-hidden="true">
+          <div class="fc-top"><span>Visualizações</span><span class="fc-eye"><svg class="icon"><use href="#i-eye"/></svg></span></div>
+          <div class="fc-value">3 acessos</div>
+          <div class="fc-sub">Último acesso há 2 min</div>
+        </div>
+      </div>
+      <nav class="vsl-chapters" aria-label="Trechos do vídeo">
+        <p class="vsl-chapters-t">Pule direto para o trecho:</p>
+        <ul>
+          <li><button type="button" data-vsl-seek="0"><b>0:00</b> Visão geral</button></li>
+          <li><button type="button" data-vsl-seek="20"><b>0:20</b> Clientes</button></li>
+          <li><button type="button" data-vsl-seek="37"><b>0:37</b> Propostas</button></li>
+          <li><button type="button" data-vsl-seek="57"><b>0:57</b> Contratos</button></li>
+          <li><button type="button" data-vsl-seek="97"><b>1:37</b> Ordem de serviço</button></li>
+          <li><button type="button" data-vsl-seek="111"><b>1:51</b> Recibos</button></li>
+          <li><button type="button" data-vsl-seek="121"><b>2:01</b> Precificação</button></li>
+          <li><button type="button" data-vsl-seek="172"><b>2:52</b> Financeiro</button></li>
+          <li><button type="button" data-vsl-seek="240"><b>4:00</b> Preço</button></li>
+        </ul>
+      </nav>
+    </div>
+  </section>
 
-<section class="dark"><div class="wrap"><div class="head c"><span class="tag" style="color:#fff">Apresentação do sistema</span>
-  <h2>Tecnologia que simplifica <b>sua gestão comercial.</b></h2>
-  <p>Uma plataforma desenvolvida para reunir informações, documentos e processos comerciais em um ambiente intuitivo e acessível de onde você estiver. Conheça como o Pro Creator funciona na prática.</p></div>
-  <div style="max-width:380px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.4)">
-    <video src="../assets/video/procreator-vsl.mp4" poster="../assets/img/vsl-capa.jpg" controls playsinline preload="none" style="width:100%;display:block"></video></div></div></section>
+  <!-- PESSOAS USANDO (carrossel no lugar das bolinhas, 29/12) -->
+  <section class="np-people" id="quem-usa" data-pc-section="quem_usa" aria-label="Pessoas usando o Pro Creator">
+    <div class="container"><p class="np-people-count" data-reveal><strong>Mais de 580 contas</strong> já foram criadas no Pro Creator.</p></div>
+    <div class="np-people-track">
+      <div class="np-people-rail">
+        <ul>
+          <li><img src="/assets/img/pessoas-01-480.webp?v=1" srcset="/assets/img/pessoas-01-280.webp?v=1 280w, /assets/img/pessoas-01-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional com o Pro Creator aberto no notebook e no celular" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-03-480.webp?v=1" srcset="/assets/img/pessoas-03-280.webp?v=1 280w, /assets/img/pessoas-03-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Prestador de serviço no escritório com o Pro Creator no computador e no celular" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-05-480.webp?v=1" srcset="/assets/img/pessoas-05-280.webp?v=1 280w, /assets/img/pessoas-05-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Notebook com o painel do Pro Creator e o aviso de proposta visualizada" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-07-480.webp?v=1" srcset="/assets/img/pessoas-07-280.webp?v=1 280w, /assets/img/pessoas-07-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional usando o Pro Creator no computador e no celular" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-09-480.webp?v=1" srcset="/assets/img/pessoas-09-280.webp?v=1 280w, /assets/img/pessoas-09-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Celular com a tela inicial do Pro Creator" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-12-480.webp?v=1" srcset="/assets/img/pessoas-12-280.webp?v=1 280w, /assets/img/pessoas-12-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="Profissional mostrando o Pro Creator no celular, com o notebook ao fundo" width="480" height="640" loading="lazy" decoding="async"></li>
+        </ul>
+        <ul aria-hidden="true">
+          <li><img src="/assets/img/pessoas-01-480.webp?v=1" srcset="/assets/img/pessoas-01-280.webp?v=1 280w, /assets/img/pessoas-01-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-03-480.webp?v=1" srcset="/assets/img/pessoas-03-280.webp?v=1 280w, /assets/img/pessoas-03-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-05-480.webp?v=1" srcset="/assets/img/pessoas-05-280.webp?v=1 280w, /assets/img/pessoas-05-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-07-480.webp?v=1" srcset="/assets/img/pessoas-07-280.webp?v=1 280w, /assets/img/pessoas-07-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-09-480.webp?v=1" srcset="/assets/img/pessoas-09-280.webp?v=1 280w, /assets/img/pessoas-09-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
+          <li><img src="/assets/img/pessoas-12-480.webp?v=1" srcset="/assets/img/pessoas-12-280.webp?v=1 280w, /assets/img/pessoas-12-480.webp?v=1 480w" sizes="(max-width: 767px) 110px, 160px" alt="" width="480" height="640" loading="lazy" decoding="async"></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container"><p class="np-people-note">Imagens ilustrativas.</p></div>
+  </section>
 
-<section id="para-quem"><div class="wrap"><div class="head c"><span class="tag">Para quem é</span>
-  <h2>Uma solução para <b>diferentes negócios.</b></h2>
-  <p>O Pro Creator atende empresas e profissionais que precisam organizar clientes, apresentar propostas comerciais e formalizar contratos.</p></div>
-  <div class="grid g4">
-    <div class="card"><h3>Prestadores de serviços</h3><p>Organize seus orçamentos, propostas, clientes e ordens de serviço.</p></div>
-    <div class="card"><h3>Agências e serviços criativos</h3><p>Apresente projetos, acompanhe aprovações e formalize contratos.</p></div>
-    <div class="card"><h3>Manutenção e instalações</h3><p>Centralize clientes, propostas e documentos comerciais.</p></div>
-    <div class="card"><h3>Consultorias e serviços especializados</h3><p>Profissionalize a apresentação dos seus serviços e o acompanhamento das negociações.</p></div>
-  </div></div></section>
+  <!-- A DOR -->
+  <section class="section np-pain" id="dor" data-pc-section="dor">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Isso já aconteceu com você?</span>
+        <h2 class="h2">Você fez a visita, mediu tudo, mandou o preço no WhatsApp… <strong>e o cliente sumiu.</strong></h2>
+        <p class="lead">Dois dias depois, ele fechou com outro. Nem sempre mais barato. Quase sempre com quem mandou uma proposta com logo, prazo e condições claras. <strong>Quem apresenta melhor, fecha mais.</strong></p>
+      </div>
+      <div class="np-ba" data-reveal>
+        <div class="np-side np-before">
+          <span class="np-tag">Do jeito de sempre</span>
+          
+          <ul>
+            <li>Preço solto no WhatsApp</li>
+            <li>Cliente no caderno, contrato no papel</li>
+            <li>Você nem sabe se ele leu</li>
+          </ul>
+        </div>
+        <div class="np-side np-after">
+          <span class="np-tag">Com o Pro Creator</span>
+          
+          <ul>
+            <li>Proposta com a sua logo, itens e prazo</li>
+            <li>Você vê quando o cliente abriu</li>
+            <li>Contrato assinado e clientes num lugar só</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<section class="alt"><div class="wrap"><div class="head c"><span class="tag">Integrações</span>
-  <h2>Suas ferramentas conectadas <b>ao processo comercial.</b></h2>
-  <p>O Pro Creator evolui com soluções e integrações para tornar sua operação mais conectada.</p></div>
-  <div class="integ">
-    <div class="card"><img src="../assets/img/logos/logo-autentique.png" alt="Autentique" width="619" height="104"><div><h3>Autentique</h3><p>Formalize contratos com assinatura digital integrada à plataforma.</p></div></div>
-    <div class="card"><div style="background:var(--navy);border-radius:8px;padding:6px 10px;flex:none"><img src="../assets/img/logos/logo-asaas-branco.png" alt="Asaas" width="300" height="51" style="height:24px"></div><div><h3>Asaas <span class="soon">Em desenvolvimento</span></h3><p>Integração planejada para conectar a formalização comercial às cobranças. Disponibilidade e condições serão comunicadas após o lançamento.</p></div></div>
-  </div></div></section>
+  <!-- RECURSOS (voltou do site no ar) -->
+  <section class="section solutions" id="solucoes" data-pc-section="solucoes">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Incluído na Licença Vitalícia</span>
+        <h2 class="h2">Muito mais do que <strong>propostas e contratos.</strong></h2>
+      </div>
 
-<section id="depoimentos"><div class="wrap"><div class="head"><span class="tag">Confiança</span>
-  <h2>Sua empresa merece uma <b>gestão comercial profissional.</b></h2>
-  <p>Conheça experiências reais de empresas que utilizam o Pro Creator e descubra como a plataforma pode ajudar na rotina do seu negócio.</p></div>
-  <div class="tst">
-    <img src="../assets/img/depoimentos/depoimento-1.webp" alt="Depoimento de cliente" loading="lazy"><img src="../assets/img/depoimentos/depoimento-2.webp" alt="Depoimento de cliente" loading="lazy">
-    <img src="../assets/img/depoimentos/depoimento-3.webp" alt="Depoimento de cliente" loading="lazy"><img src="../assets/img/depoimentos/depoimento-5.webp" alt="Depoimento de cliente" loading="lazy">
-    <img src="../assets/img/depoimentos/depoimento-4.webp" alt="Depoimento de cliente" loading="lazy"><img src="../assets/img/depoimentos/depoimento-6.webp" alt="Depoimento de cliente" loading="lazy">
-  </div></div></section>
+      <div class="bento">
+        <article class="card span-7" data-reveal>
+          <span class="tile"><svg class="icon"><use href="#i-users"/></svg></span>
+          <h3>Gestão comercial organizada</h3>
+          <p>Clientes, propostas, contratos, ordens de serviço, recibos ilimitados e financeiro básico em um só lugar.</p>
+          <div class="card-media"><img src="/assets/img/tela-dashboard.webp" srcset="/assets/img/tela-dashboard-960.webp?v=1 960w, /assets/img/tela-dashboard-1200.webp?v=1 1200w, /assets/img/tela-dashboard.webp 1894w" sizes="(max-width:1024px) 90vw, 560px" decoding="async" alt="Tela de gestão de clientes do Pro Creator" width="1894" height="1184" loading="lazy"></div>
+        </article>
 
-<section class="alt" id="planos"><div class="wrap"><div class="head c"><span class="tag">Planos</span>
-  <h2>Planos que acompanham <b>a realidade da sua empresa.</b></h2>
-  <p>Escolha a solução ideal para sua operação comercial. Todos com 7 dias de garantia.</p></div>
-  <div class="plans">
-    <div class="plan"><h3>Vitalício</h3><p class="for">Pagamento único, sem mensalidade e sem renovação automática.</p>
-      <span class="old">De R$ 197,00 por</span><div class="price">R$ 67,90 <small>pagamento único</small></div>
-      <ul><li>Propostas com sua marca</li><li>Aprovação online e acompanhamento</li><li>Contratos e assinatura digital</li><li>Ordens de serviço e recibos</li><li>Até 50 clientes · 20 propostas/mês · 10 contratos/mês</li></ul>
-      <a class="btn btn-ob" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448" target="_blank" rel="noopener noreferrer">Quero o Vitalício</a></div>
-    <div class="plan"><h3>Pro</h3><p class="for">Para profissionais e empresas que desejam organizar e profissionalizar sua gestão comercial.</p>
-      <span class="old">De R$ 197,90/mês por</span><div class="price">R$ 97,90 <small>/mês</small></div>
-      <ul><li>Benefícios do Vitalício</li><li>Até 500 clientes · 150 propostas/mês</li><li>40 contratos/mês · 60 OS/mês</li><li>Contratos próprios em PDF</li></ul>
-      <a class="btn btn-ob" href="https://payfast.greenn.com.br/c34acg9/offer/W3wrbT?ch_id=17448" target="_blank" rel="noopener noreferrer">Assinar o Pro</a></div>
-    <div class="plan rec"><span class="badge">RECOMENDADO</span><h3>Business</h3><p class="for">Para empresas que precisam ampliar o controle comercial com mais capacidade e recursos de colaboração.</p>
-      <span class="old">De R$ 247,90/mês por</span><div class="price">R$ 127,90 <small>/mês</small></div>
-      <ul><li>Benefícios do Vitalício e do Pro</li><li>Clientes e propostas ilimitados</li><li>Até 100 contratos/mês</li><li>Até 5 colaboradores</li></ul>
-      <a class="btn btn-b" href="https://payfast.greenn.com.br/emvqrze/offer/FbAxZK?ch_id=17448" target="_blank" rel="noopener noreferrer">Assinar o Business</a></div>
-  </div><p class="note">Recursos e limites variam conforme o plano contratado. Funcionalidades em desenvolvimento serão disponibilizadas conforme evolução da plataforma.</p></div></section>
+        <article class="card card-blue span-5" data-reveal>
+          <img class="card-mark" src="/assets/img/simbolo-branco.svg" alt="" aria-hidden="true">
+          <span class="tile"><svg class="icon"><use href="#i-file"/></svg></span>
+          <h3>Propostas com a sua marca</h3>
+          <p>Sua logo nas propostas, contratos, ordens de serviço e recibos. Envie por <strong>link, WhatsApp ou PDF.</strong></p>
+        </article>
 
-<section id="duvidas"><div class="wrap" style="max-width:860px"><div class="head c"><span class="tag">Perguntas frequentes</span><h2>Dúvidas <b>frequentes.</b></h2></div>
-  <details open><summary>O que é o Pro Creator?</summary><p>O Pro Creator é uma plataforma de gestão comercial que reúne soluções para organizar clientes, criar propostas, acompanhar aprovações e formalizar contratos digitais.</p></details>
-  <details><summary>Existe alguma mensalidade?</summary><p>O plano Vitalício tem pagamento único de R$ 67,90, sem mensalidade. Os planos Pro (R$ 97,90/mês) e Business (R$ 127,90/mês) são assinaturas mensais.</p></details>
-  <details><summary>Posso usar minha própria marca nas propostas?</summary><p>Sim. Você pode personalizar suas propostas comerciais com a identidade da sua empresa.</p></details>
-  <details><summary>Os contratos possuem assinatura digital?</summary><p>Sim. O Pro Creator oferece assinatura digital de contratos por meio de sua integração com a Autentique, sem cobrança adicional por assinatura, respeitando os limites de contratos de cada plano.</p></details>
-  <details><summary>Posso utilizar contratos próprios?</summary><p>Sim. Nos planos Pro e Business, você pode importar contratos em PDF e encaminhá-los para assinatura digital.</p></details>
-  <details><summary>Como funciona a garantia?</summary><p>Você tem 7 dias para testar na prática. Se não fizer sentido para a sua rotina, é só solicitar o reembolso dentro do prazo da garantia.</p></details>
-</div></section>
+        <article class="card card-center span-4" data-reveal>
+          <span class="tile"><svg class="icon"><use href="#i-file-sign"/></svg></span>
+          <h3>Contratos e assinatura digital</h3>
+          <p>Formalize seus negócios pela Autentique, sem precisar sair da plataforma.</p>
+        </article>
 
-<section style="padding-top:0"><div class="wrap"><div class="banner"><h2>Sua próxima proposta começa com uma gestão comercial melhor.</h2>
-  <p>Organize seus processos, apresente sua empresa com profissionalismo e tenha mais controle sobre cada etapa do seu comercial.</p>
-  <a class="btn btn-y" href="#planos">Quero meu acesso</a><small style="color:rgba(255,255,255,.9)">7 dias de garantia · Acesso imediato</small></div></div></section>
+        <article class="card card-split span-8" data-reveal>
+          <div class="card-copy">
+            <span class="tile"><svg class="icon"><use href="#i-eye"/></svg></span>
+            <h3>Acompanhamento de visualizações</h3>
+            <p>Saiba quando seu cliente visualizou sua proposta e acompanhe o andamento da negociação.</p>
+          </div>
+          <div class="notify" aria-hidden="true">
+            <div class="notify-track">
+              <div class="notify-item"><span class="ni-logo"><img src="/assets/img/simbolo-branco.svg" alt=""></span><p>Nova <b>visualização!</b><br>Cliente abriu sua proposta</p><time>agora</time></div>
+              <div class="notify-item"><span class="ni-logo"><img src="/assets/img/simbolo-branco.svg" alt=""></span><p>Proposta <b>aprovada!</b><br>Valor: R$ 4.850,00</p><time>agora</time></div>
+              <div class="notify-item"><span class="ni-logo"><img src="/assets/img/simbolo-branco.svg" alt=""></span><p>Contrato <b>assinado!</b><br>Via Autentique</p><time>agora</time></div>
+              <div class="notify-item"><span class="ni-logo"><img src="/assets/img/simbolo-branco.svg" alt=""></span><p>Nova <b>visualização!</b><br>Cliente abriu sua proposta</p><time>agora</time></div>
+              <div class="notify-item"><span class="ni-logo"><img src="/assets/img/simbolo-branco.svg" alt=""></span><p>Proposta <b>aprovada!</b><br>Valor: R$ 4.850,00</p><time>agora</time></div>
+              <div class="notify-item"><span class="ni-logo"><img src="/assets/img/simbolo-branco.svg" alt=""></span><p>Contrato <b>assinado!</b><br>Via Autentique</p><time>agora</time></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-split span-12" data-reveal>
+          <div class="card-copy">
+            <span class="tile"><svg class="icon"><use href="#i-check"/></svg></span>
+            <h3>Aprovação online</h3>
+            <p>Seu cliente analisa e aprova a proposta diretamente por um link.</p>
+          </div>
+          <svg class="flow" viewBox="0 0 320 300" aria-hidden="true">
+            <defs>
+              <linearGradient id="g-tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0090FF"/><stop offset="1" stop-color="#006FFF"/></linearGradient>
+            </defs>
+            <g fill="#F6F9FE" stroke="#DCE6F3" stroke-width="1.5">
+              <rect x="16" y="8" width="84" height="56" rx="14"/><rect x="118" y="8" width="84" height="56" rx="14"/><rect x="220" y="8" width="84" height="56" rx="14"/>
+              <rect x="16" y="236" width="84" height="56" rx="14"/><rect x="118" y="236" width="84" height="56" rx="14"/><rect x="220" y="236" width="84" height="56" rx="14"/>
+            </g>
+            <g fill="#DCE6F3">
+              <rect x="30" y="26" width="44" height="6" rx="3"/><rect x="30" y="40" width="30" height="6" rx="3"/>
+              <rect x="132" y="26" width="44" height="6" rx="3"/><rect x="132" y="40" width="30" height="6" rx="3"/>
+              <rect x="234" y="26" width="44" height="6" rx="3"/><rect x="234" y="40" width="30" height="6" rx="3"/>
+              <rect x="30" y="254" width="44" height="6" rx="3"/><rect x="30" y="268" width="30" height="6" rx="3"/>
+              <rect x="132" y="254" width="44" height="6" rx="3"/><rect x="132" y="268" width="30" height="6" rx="3"/>
+              <rect x="234" y="254" width="44" height="6" rx="3"/><rect x="234" y="268" width="30" height="6" rx="3"/>
+            </g>
+            <g fill="none" stroke="#CFDDF0" stroke-width="2">
+              <path d="M58 64c0 40 102 30 102 50M160 64v50M262 64c0 40-102 30-102 50"/>
+              <path d="M160 186c0 20-102 10-102 50M160 186v50M160 186c0 20 102 10 102 50"/>
+            </g>
+            <g fill="none" stroke="#0090FF" stroke-width="2" stroke-dasharray="6 10" class="flow-dash">
+              <path d="M58 64c0 40 102 30 102 50M160 64v50M262 64c0 40-102 30-102 50"/>
+              <path d="M160 186c0 20-102 10-102 50M160 186v50M160 186c0 20 102 10 102 50"/>
+            </g>
+            <rect x="122" y="112" width="76" height="76" rx="10" fill="url(#g-tile)"/>
+            <image href="/assets/img/simbolo-branco.svg" x="141" y="130" width="38" height="40"/>
+          </svg>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA (voltou do site no ar) -->
+  <section class="section how" id="como-funciona" data-pc-section="como_funciona">
+    <img class="how-mark" src="/assets/img/simbolo-branco.svg" alt="" aria-hidden="true">
+    <div class="container">
+      <span class="eyebrow">Como funciona</span>
+      <h2 class="h2">Da proposta ao contrato assinado.</h2>
+      <ol class="steps">
+        <li class="step" data-reveal>
+          <span class="chip">Clientes</span>
+          <span class="step-num"><span>/</span>01</span>
+          <div><h3>Organize seus clientes</h3><p>Mantenha informações e históricos comerciais em um só lugar.</p></div>
+          <span class="step-tag">Histórico organizado</span>
+        </li>
+        <li class="step" data-reveal>
+          <span class="chip">Propostas</span>
+          <span class="step-num"><span>/</span>02</span>
+          <div><h3>Envie propostas profissionais</h3><p>Apresente seus serviços por link, WhatsApp ou PDF.</p></div>
+          <span class="step-tag">Link profissional</span>
+        </li>
+        <li class="step" data-reveal>
+          <span class="chip">Aprovação</span>
+          <span class="step-num"><span>/</span>03</span>
+          <div><h3>Acompanhe e receba a aprovação</h3><p>Visualize os acessos e receba o aceite online.</p></div>
+          <span class="step-tag">Aprovação online</span>
+        </li>
+        <li class="step" data-reveal>
+          <span class="chip">Contratos</span>
+          <span class="step-num"><span>/</span>04</span>
+          <div><h3>Formalize o contrato</h3><p>Envie o documento para assinatura digital e acompanhe o processo.</p></div>
+          <span class="step-tag">Assinatura digital</span>
+        </li>
+      </ol>
+      <div class="how-cta">
+        <a class="btn btn-white" data-plan="vitalicio" data-value="67.90" data-pc-cta="como_funciona" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448&amp;pc_pg=v2" target="_blank" rel="noopener noreferrer">Quero começar agora <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS (voltou do site no ar + nota média) -->
+  <section class="section testimonials" id="depoimentos" data-pc-section="depoimentos" data-testimonials>
+    <div class="container">
+      <div class="section-head t-head">
+        <span class="eyebrow">Quem já adquiriu, recomenda</span>
+        <h2 class="h2">Empresas que escolheram trabalhar <strong>de forma mais profissional.</strong></h2>
+      </div>
+      <p class="t-score"><span class="t-stars" aria-hidden="true">★★★★★</span> <b>4,8 de 5</b> em 21 avaliações feitas dentro do app</p>
+      <div class="t-grid t-grid-real">
+        <figure class="t-card t-feature">
+          <span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span>
+          <blockquote data-slot="texto">Excelente ferramenta para melhorar nossos processos de vendas, estão de Parabéns!</blockquote>
+          <figcaption><img class="t-avatar" src="/assets/img/clientes/integriseg.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-who"><strong data-slot="nome">Gildesio Araújo Silva</strong><span data-slot="empresa">Avaliação feita dentro do app</span></span></figcaption>
+        </figure>
+        <div class="t-card t-ratings">
+          <span class="t-num">Avaliações 5 de 5 no app</span>
+          <ul>
+            <li class="t-rate"><img src="/assets/img/clientes/keep-safe.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Keep Safe</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+            <li class="t-rate"><img src="/assets/img/clientes/pinheiro.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Antonio Pinheiro Soares Filho</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+            <li class="t-rate"><img src="/assets/img/clientes/publiee.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Publiee Comunicação e Marketing</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+            <li class="t-rate"><img src="/assets/img/clientes/edgard-a.webp" alt="" width="120" height="120" loading="lazy" decoding="async"><span class="t-rate-name">Edgard Almeida</span><span class="t-stars" role="img" aria-label="Nota 5 de 5">★★★★★</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="t-cta">
+        <h3>Sua empresa pode ser a próxima.</h3>
+        <a class="btn btn-primary" data-plan="vitalicio" data-value="67.90" data-pc-cta="depoimentos" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448&amp;pc_pg=v2" target="_blank" rel="noopener noreferrer">Garantir minha Licença Vitalícia <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        <p class="microcopy t-cta-trust"><span>Pagamento único</span> • <span>Acesso imediato</span> • <span>Garantia de 7 dias</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUA MARCA (voltou do site no ar) -->
+  <section class="section audience" id="sua-marca" data-pc-section="sua_marca">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Sua marca</span>
+        <h2 class="h2">Sua empresa tem uma identidade. <strong>Seu sistema também pode ter.</strong></h2>
+        <p class="lead">Cadastre sua logo uma vez e ela aparece em todas as propostas, contratos, ordens de serviço e recibos.</p>
+        <p class="lead np-ideal"><strong>Para quem vende serviço:</strong> câmeras e TI, elétrica e solar, reforma, manutenção, contabilidade e mais. Não é para loja nem estoque.</p>
+      </div>
+    </div>
+    <div class="np-docs" data-reveal>
+      <div class="np-docs-track">
+        <div class="np-docs-rail">
+          <ul>
+            <li><img src="/assets/img/doc-1.webp?v=1" alt="Proposta com a marca da empresa, versão clara" width="235" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-2.webp?v=1" alt="Contrato de prestação de serviço" width="301" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-3.webp?v=1" alt="Ordem de serviço com serviços e materiais" width="302" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-4.webp?v=1" alt="Proposta com a marca da empresa, versão escura" width="234" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-5.webp?v=1" alt="Proposta comercial" width="300" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-1.webp?v=1" alt="" width="235" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-2.webp?v=1" alt="" width="301" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-3.webp?v=1" alt="" width="302" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-4.webp?v=1" alt="" width="234" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-5.webp?v=1" alt="" width="300" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-1.webp?v=1" alt="" width="235" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-2.webp?v=1" alt="" width="301" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-3.webp?v=1" alt="" width="302" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-4.webp?v=1" alt="" width="234" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-5.webp?v=1" alt="" width="300" height="426" loading="lazy" decoding="async"></li>
+          </ul>
+          <ul aria-hidden="true">
+            <li><img src="/assets/img/doc-1.webp?v=1" alt="" width="235" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-2.webp?v=1" alt="" width="301" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-3.webp?v=1" alt="" width="302" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-4.webp?v=1" alt="" width="234" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-5.webp?v=1" alt="" width="300" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-1.webp?v=1" alt="" width="235" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-2.webp?v=1" alt="" width="301" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-3.webp?v=1" alt="" width="302" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-4.webp?v=1" alt="" width="234" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-5.webp?v=1" alt="" width="300" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-1.webp?v=1" alt="" width="235" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-2.webp?v=1" alt="" width="301" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-3.webp?v=1" alt="" width="302" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-4.webp?v=1" alt="" width="234" height="426" loading="lazy" decoding="async"></li>
+            <li><img src="/assets/img/doc-5.webp?v=1" alt="" width="300" height="426" loading="lazy" decoding="async"></li>
+          </ul>
+        </div>
+      </div>
+      <div class="container"><p class="np-docs-note">Exemplos de proposta, contrato e ordem de serviço gerados pelo Pro Creator.</p></div>
+    </div>
+  </section>
+
+
+  <!-- APARELHOS -->
+  <section class="section np-devices" id="aparelhos" data-pc-section="aparelhos">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Celular, tablet e computador</span>
+        <h2 class="h2">Começa no celular. <strong>Continua onde você estiver.</strong></h2>
+        <p class="lead">Monte a proposta na visita, pelo celular. No escritório, abra no computador ou no tablet, com a mesma conta. Sem instalar nada.</p>
+        <ul class="np-chips"><li>Celular</li><li>Tablet</li><li>Computador</li></ul>
+      </div>
+      <figure class="np-devices-fig" data-reveal><img class="np-devices-img" src="/assets/img/hero-aparelhos-reais-1000.webp?v=1" srcset="/assets/img/hero-aparelhos-reais-700.webp?v=1 700w, /assets/img/hero-aparelhos-reais-1000.webp?v=1 1000w, /assets/img/hero-aparelhos-reais-1600.webp?v=1 1600w" sizes="(max-width: 767px) 92vw, 760px" alt="Pro Creator no computador, no tablet e no celular, com a mesma conta" width="1600" height="1124" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <!-- OFERTA -->
+  <section class="section plans np-offer" id="planos" data-pc-section="planos">
+    <img class="plans-mark" src="/assets/img/simbolo-branco.svg" alt="" aria-hidden="true">
+    <div class="container">
+      <div class="section-head" data-reveal>
+        <span class="eyebrow">Licença Vitalícia</span>
+        <h2 class="h2">Tudo isso por <strong>R$ 67,90. Uma vez só.</strong></h2>
+        <p class="lead">Pague uma vez e use todo mês. Sem mensalidade e sem renovação automática.</p>
+      </div>
+      <article class="plan plan-lifetime" id="plano-vitalicio" data-reveal>
+        <div class="plan-lifetime-main">
+          <div><div class="plan-label">Pagamento único</div><div class="plan-name"><h3>Licença Vitalícia</h3><span class="plan-tag">Sem mensalidade</span></div></div>
+          <div class="price-wrap"><div class="price" aria-label="R$ 67,90 em pagamento único"><span class="cur">R$</span><span class="int">67</span><span class="dec">,90 único</span></div></div>
+          <a class="btn btn-primary btn-block" data-plan="vitalicio" data-value="67.90" data-pc-cta="planos_card" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448&amp;pc_pg=v2" target="_blank" rel="noopener noreferrer">Garantir minha Licença Vitalícia <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+          <p class="plan-assure"><span>Acesso na hora</span> · <span>Garantia de 7 dias</span> · <span>Sem renovação automática</span></p>
+        </div>
+        <div class="plan-lifetime-side">
+          <ul>
+            <li><svg class="icon"><use href="#i-check"/></svg>Sua logo em propostas, contratos, ordens de serviço e recibos</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Envio por link, WhatsApp ou PDF</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Você vê quando o cliente abriu, e ele aprova pelo link</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Contrato com assinatura digital pela Autentique</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Ordens de serviço, recibos e financeiro</li>
+          </ul>
+          <div class="plan-limits">
+            <span class="plan-limits-title">Suas cotas voltam todo mês, sem pagar nada a mais.</span>
+            <div class="limit-grid limit-grid-5">
+              <div><b>1.000</b><span>clientes para cadastrar</span></div>
+              <div><b>100</b><span>propostas por mês</span></div>
+              <div><b>20</b><span>contratos por mês</span></div>
+              <div><b>100</b><span>ordens de serviço por mês</span></div>
+              <div><b class="lim-word">Ilimitados</b><span>recibos</span></div>
+            </div>
+          </div>
+        </div>
+      </article>
+      <div class="np-guarantee" data-reveal>
+        <span class="np-g-seal"><b>7</b>dias</span>
+        <p><strong>Garantia de 7 dias para testar de verdade.</strong> Se não for para a sua empresa, você pede o reembolso dentro do prazo, conforme as condições da compra.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEITO PARA QUEM VIVE DISSO (referência Órbita). 29/12 15h: Daniel pediu sem foto (opções guardadas em /assets/img/feito-*). -->
+  <section class="section np-maker" id="quem-faz" data-pc-section="quem_faz">
+    <div class="container">
+      <div class="np-maker-card" data-reveal>
+        <div class="np-maker-copy">
+          <span class="np-maker-tag">Feito para quem vive disso</span>
+          <h2 class="np-maker-title">Feito para quem vende serviço, <strong>ouvindo quem usa.</strong></h2>
+          <p>As melhorias do Pro Creator nascem dos pedidos de clientes reais, feitos pelo chat dentro do app.</p>
+        </div>
+        <div class="np-maker-side">
+          <ul class="np-maker-stats">
+            <li><b>+580</b><span>contas criadas</span></li>
+            <li><b>4,8 de 5</b><span>avaliação no app</span></li>
+            <li><b>Chat no app</b><span>atendimento direto</span></li>
+          </ul>
+          <a class="btn btn-primary" data-plan="vitalicio" data-value="67.90" data-pc-cta="quem_faz" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448&amp;pc_pg=v2" target="_blank" rel="noopener noreferrer">Começar agora <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DÚVIDAS -->
+  <section class="section faq np-faq" id="duvidas" data-pc-section="faq">
+    <div class="container">
+      <div class="faq-head" data-reveal>
+        <span class="eyebrow">Dúvidas</span>
+        <h2 class="h2">As 6 perguntas que mais aparecem</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open><summary>Serve para loja ou controle de estoque?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Não. O Pro Creator é para quem vende serviço: orçamento, proposta, contrato, ordem de serviço e recibo. Ele não faz controle de estoque nem venda de balcão.</p></details>
+        <details class="faq-item"><summary>Preciso pagar mensalidade?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Não. Você paga R$ 67,90 uma vez e usa todo mês, dentro do que a licença inclui. A compra não tem renovação automática. Os planos mensais existem dentro do app, mas são opcionais.</p></details>
+        <details class="faq-item"><summary>Gera boleto e nota fiscal?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Na Licença Vitalícia, não. Nos planos mensais com o Asaas, a partir do Pro, você cobra por boleto, Pix ou cartão pelo link da proposta, e a nota fiscal é emitida pelo próprio Asaas.</p></details>
+        <details class="faq-item"><summary>Posso usar meu próprio modelo de contrato?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>A licença já vem com modelos de contrato prontos. Enviar o seu próprio contrato em PDF para assinatura é a partir do plano Pro.</p></details>
+        <details class="faq-item"><summary>Quantas pessoas podem usar?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>A Licença Vitalícia é para 1 usuário. Para a equipe, cada um com seu login, existem os planos mensais.</p></details>
+        <details class="faq-item"><summary>Posso colocar fotos nos orçamentos?<span class="pm"><svg class="icon"><use href="#i-plus"/></svg></span></summary><p>Sim. Você coloca fotos nos produtos e serviços.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FECHAMENTO -->
+  <section class="final" id="comecar" data-pc-section="cta_final">
+    <div class="container">
+      <h2 class="h2" data-reveal>O próximo orçamento que você mandar <strong>pode ser o que fecha.</strong></h2>
+      <p class="lead" data-reveal>Hoje mesmo você coloca a sua logo e manda a primeira proposta.</p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-primary" data-plan="vitalicio" data-value="67.90" data-pc-cta="final" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448&amp;pc_pg=v2" target="_blank" rel="noopener noreferrer">Mandar minha 1ª proposta hoje <span class="btn-arrow"><svg class="icon"><use href="#i-arrow"/></svg></span></a>
+      </div>
+      <p class="microcopy" data-reveal><span>R$ 67,90 uma vez</span> • <span>Acesso na hora</span> • <span>Garantia de 7 dias</span></p>
+      <p class="final-pay" data-reveal>Pague no Pix ou no cartão, à vista.</p>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap"><div class="cols">
-  <div><img src="../assets/img/logo-procreator.png" alt="Pro Creator" width="766" height="116"><p>Pro Creator — Sua gestão comercial em um só lugar.</p></div>
-  <div><h4>Plataforma</h4><a href="#solucoes">Soluções</a><a href="#como-funciona">Como funciona</a><a href="#para-quem">Para quem é</a></div>
-  <div><h4>Comercial</h4><a href="#planos">Planos</a><a href="#duvidas">Dúvidas</a><a href="/conteudos/">Conteúdos</a></div>
-  <div><h4>Suporte</h4><a href="https://termos-de-usoo.netlify.app/" target="_blank" rel="noopener noreferrer">Termos de Uso</a><a href="/politica-de-privacidade/" target="_blank" rel="noopener noreferrer">Política de Privacidade</a></div>
-</div><div class="legal">© 2026 Pro Creator. Todos os direitos reservados. · CNPJ: 34.428.447/0001-88</div></div></footer>
-</body></html>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/img/logo-procreator-fundo-escuro.svg" alt="Pro Creator" width="178" height="27" loading="lazy">
+        <p>O sistema comercial da sua empresa. <span>Com a sua marca.</span><br>Pague uma única vez. Use todos os dias.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <a href="#inicio">Home</a><a href="#solucoes">Recursos</a><a href="#como-funciona">Como funciona</a><a href="#planos">Licença Vitalícia</a><a href="#duvidas">Dúvidas</a><a href="/conteudos/">Conteúdos</a>
+      </div>
+      <div class="footer-col">
+        <h4>Canais</h4>
+        <a href="https://www.instagram.com/procreatoroficial/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.youtube.com/@ProCreatoroficial" target="_blank" rel="noopener noreferrer">YouTube</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="https://termos-de-usoo.netlify.app/" target="_blank" rel="noopener noreferrer">Termos de Uso</a><a href="/politica-de-privacidade/">Política de Privacidade</a><a href="/politica-de-cookies/">Cookies</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Pro Creator. Todos os direitos reservados. <span class="footer-cnpj">CNPJ: 34.428.447/0001-88</span></div>
+  </div>
+</footer>
+
+<div class="sticky-cta" data-sticky-cta aria-hidden="true">
+  <a class="btn btn-primary" data-plan="vitalicio" data-value="67.90" data-pc-cta="sticky" tabindex="-1" href="https://payfast.greenn.com.br/a5n5wc3/offer/yPLTLd?ch_id=17448&amp;pc_pg=v2" target="_blank" rel="noopener noreferrer"><b>R$ 67,90</b><span>Garantir minha Licença Vitalícia</span></a>
+</div>
+<script>(function(){var l=document.getElementById("pc-loader");if(l)l.classList.add("done")})();</script>
+<script src="/assets/js/main-v2.js?v=20270102a" defer></script>
+<script src="/assets/js/cookies.js?v=20261217a" defer></script>
+<div class="bottom-fade" aria-hidden="true"></div>
+<script>
+(function(){var f=document.querySelector('.bottom-fade');if(!f)return;function u(){var end=window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-40;f.classList.toggle('on',window.scrollY>40&&!end);}window.addEventListener('scroll',u,{passive:true});u();})();
+</script>
+</body>
+</html>
